@@ -60,7 +60,8 @@ if (-not $origin) {
 # 2. Копируем исходники (без служебных и сборочных папок)
 $excludeDirNames = @(
   'node_modules', 'dist', 'temp', 'YLauncher-upload', '.git', 'coverage',
-  'artifacts', 'test-results', 'playwright-report', '.cache', 'bench-out', '.showcase-data'
+  'artifacts', 'test-results', 'playwright-report', '.cache', 'bench-out', '.showcase-data',
+  '.workbuddy-ai'
 )
 $excludePaths = @(
   (Join-Path $root 'xmcl-electron-app\build'),
