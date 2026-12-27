@@ -22,13 +22,17 @@ param(
   [switch]$NoPush
 )
 
-$ErrorActionPreference = 'Stop'
+# Native git/robocopy write progress to stderr; keep ErrorActionPreference at
+# Continue and check $LASTEXITCODE explicitly so PowerShell 5.1 never aborts on
+# an informational stderr line when output is redirected.
+$ErrorActionPreference = 'Continue'
 $root = Split-Path -Parent $PSScriptRoot
 $upload = Join-Path $root 'YLauncher-upload'
 $remote = 'https://github.com/yolokosik/Ylauncher.git'
 
 $pkg = Get-Content (Join-Path $root 'xmcl-electron-app\package.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $version = [string]$pkg.version
+if (-not $version) { throw 'Не удалось прочитать версию из xmcl-electron-app\package.json.' }
 if (-not $Message) { $Message = "YLauncher $version" }
 $tagName = "v$version"
 
