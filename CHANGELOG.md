@@ -15,6 +15,7 @@
 
 ### Обновление
 - `PUBLISH-GITHUB.cmd` (и `scripts/publish-update.ps1`): копирует исходники в `YLauncher-upload`, коммитит, отправляет на GitHub и предлагает поставить тег релиза `v1.2.0`.
+- Сборка: в установщик и архивы добавлены локали Electron `ru`, `uk`, `de`, `fr`, `es`, `pt-BR`, `pl`, `tr`, `zh-CN` (к `en-US`).
 
 ## 1.1.0
 
