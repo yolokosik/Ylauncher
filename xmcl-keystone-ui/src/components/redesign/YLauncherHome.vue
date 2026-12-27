@@ -145,13 +145,8 @@ onUnmounted(() => {
 
 const newYearInfo = computed(() => {
   const current = now.value
-  const month = current.getMonth()
-  const date = current.getDate()
-  if (month === 0 && date <= 7) {
-    return { show: true, text: t('newYear.greeting') }
-  }
-  if (month !== 11) return { show: false, text: '' }
-  const today = new Date(current.getFullYear(), month, date)
+  if (current.getMonth() !== 11) return { show: false, text: '' }
+  const today = new Date(current.getFullYear(), 11, current.getDate())
   const next = new Date(current.getFullYear() + 1, 0, 1)
   const days = Math.max(1, Math.round((next.getTime() - today.getTime()) / 86_400_000))
   return { show: true, text: t('newYear.countdown', { n: days }) }
