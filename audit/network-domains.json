@@ -1,0 +1,635 @@
+{
+  "...": [
+    "xmcl-runtime-api/src/commands/install/installResource.ts",
+    "xmcl-runtime-api/src/commands/marketRef.ts",
+    "xmcl-runtime-api/src/commands/types.ts"
+  ],
+  "127.0.0.1": [
+    "xmcl-runtime/user/utils/loginModrinth.ts",
+    "xmcl-runtime/xmclAccount/XmclAccountService.ts"
+  ],
+  "account.microsoft.com": [
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue"
+  ],
+  "account.xbox.com": [
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue"
+  ],
+  "afdian.net": [
+    ".github/FUNDING.yml"
+  ],
+  "ai.xmcl.app": [
+    "xmcl-runtime-api/src/services/AgentService.ts",
+    "xmcl-runtime-api/src/services/XmclApiEndpoints.ts",
+    "xmcl-runtime/agent/providerProtocol.ts"
+  ],
+  "aka.ms": [
+    ".github/workflows/deploy-release.yml",
+    "xmcl-keystone-ui/src/composables/agent/tools.ts",
+    "xmcl-keystone-ui/src/views/BaseSettingServerRun.vue"
+  ],
+  "api-staging.xmcl.app": [
+    "xmcl-runtime/infra/plugins/flights.ts"
+  ],
+  "api.cfwidget.com": [
+    "xmcl-runtime/instance/InstanceSavesService.ts"
+  ],
+  "api.curseforge.com": [
+    "packages/curseforge/index.ts"
+  ],
+  "api.deepseek.com": [
+    ".github/actions/generate-release-note/index.js"
+  ],
+  "api.github.com": [
+    "xmcl-electron-app/main/utils/updater.ts"
+  ],
+  "api.minecraftservices.com": [
+    "packages/user/microsoft.ts",
+    "packages/user/mojang.ts"
+  ],
+  "api.modpacks.ch": [
+    "xmcl-keystone-ui/src/util/ftbClient.ts"
+  ],
+  "api.modrinth.com": [
+    "packages/modrinth/index.ts",
+    "xmcl-keystone-ui/src/util/clients.ts"
+  ],
+  "api.mojang.com": [
+    "packages/user/mojang.ts",
+    "xmcl-runtime/user/LocalSkinService.ts"
+  ],
+  "api.openai.com": [
+    "xmcl-keystone-ui/locales/ar-EG.yaml",
+    "xmcl-keystone-ui/locales/ar.yaml",
+    "xmcl-keystone-ui/locales/bn.yaml",
+    "xmcl-keystone-ui/locales/de.yaml",
+    "xmcl-keystone-ui/locales/en-IN.yaml",
+    "xmcl-keystone-ui/locales/en.yaml",
+    "xmcl-keystone-ui/locales/es-ES.yaml",
+    "xmcl-keystone-ui/locales/fr.yaml",
+    "xmcl-keystone-ui/locales/gl.yaml",
+    "xmcl-keystone-ui/locales/hi.yaml",
+    "xmcl-keystone-ui/locales/hu.yaml",
+    "xmcl-keystone-ui/locales/id.yaml",
+    "xmcl-keystone-ui/locales/it-IT.yaml",
+    "xmcl-keystone-ui/locales/ja-JP.yaml",
+    "xmcl-keystone-ui/locales/kz.yaml",
+    "xmcl-keystone-ui/locales/lolcat.yaml",
+    "xmcl-keystone-ui/locales/nl.yaml",
+    "xmcl-keystone-ui/locales/pl.yaml",
+    "xmcl-keystone-ui/locales/pt-BR.yaml",
+    "xmcl-keystone-ui/locales/ru.yaml",
+    "xmcl-keystone-ui/locales/sa.yaml",
+    "xmcl-keystone-ui/locales/ta.yaml",
+    "xmcl-keystone-ui/locales/tr.yaml",
+    "xmcl-keystone-ui/locales/uk.yaml",
+    "xmcl-keystone-ui/locales/vi.yaml",
+    "xmcl-keystone-ui/locales/zh-CN.yaml",
+    "xmcl-keystone-ui/locales/zh-HK.yaml",
+    "xmcl-keystone-ui/locales/zh-TW.yaml"
+  ],
+  "api.xmcl.app": [
+    "xmcl-keystone-ui/src/composables/launcherNews.ts",
+    "xmcl-runtime-api/src/services/XmclApiEndpoints.ts",
+    "xmcl-runtime/elyby/ElyByService.ts",
+    "xmcl-runtime/infra/plugins/flights.ts",
+    "xmcl-runtime/moddb/databaseDownload.ts",
+    "xmcl-runtime/xmclAccount/XmclAccountApi.ts"
+  ],
+  "auth.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "authlib-injector.yushi.moe": [
+    "xmcl-runtime/authlibInjector/AuthlibInjectorService.ts"
+  ],
+  "authserver.ely.by": [
+    "xmcl-keystone-ui/src/views/BaseSettingGeneral.vue",
+    "xmcl-runtime/user/YggdrasilSeriveRegistry.ts",
+    "xmcl-runtime/user/utils/userData.ts"
+  ],
+  "bmclapi2.bangbang93.com": [
+    "xmcl-electron-app/main/controllers/optifine.ts",
+    "xmcl-electron-app/main/controllers/optifineSource.ts",
+    "xmcl-runtime-api/src/entities/setting.ts",
+    "xmcl-runtime/install/InstallCoordinator.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "bmclapidoc.bangbang93.com": [
+    "xmcl-keystone-ui/src/views/SettingNetwork.vue"
+  ],
+  "cdn.azul.com": [
+    "xmcl-runtime/java/zulu.json"
+  ],
+  "cdn.discordapp.com": [
+    "packages/discord-rpc/Client.ts"
+  ],
+  "chat.deepseek.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "chat.openai.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "chat.qwen.ai": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "chat.z.ai": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "chatglm.cn": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "code.google.com": [
+    "xmcl-electron-app/sourcemap.ts"
+  ],
+  "codeload.github.com": [
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml"
+  ],
+  "data.mcappx.com": [
+    "xmcl-runtime/bedrock/versionList.ts"
+  ],
+  "device.auth.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "discord.com": [
+    ".github/ISSUE_TEMPLATE/bug_report.yaml",
+    ".github/ISSUE_TEMPLATE/bug_report_zh.yaml",
+    "packages/discord-rpc/Client.ts",
+    "packages/discord-rpc/structures/ClientUser.ts",
+    "packages/discord-rpc/structures/Message.ts",
+    "packages/discord-rpc/structures/User.ts",
+    "packages/discord-rpc/structures/VoiceSettings.ts"
+  ],
+  "docs.curseforge.com": [
+    "packages/curseforge/index.ts"
+  ],
+  "docs.github.com": [
+    ".github/workflows/sign-release.yml"
+  ],
+  "docs.meilisearch.com": [
+    "packages/modrinth/index.ts"
+  ],
+  "docs.modrinth.com": [
+    "packages/modrinth/index.ts",
+    "xmcl-keystone-ui/src/views/BaseSettingModpackFiles.vue",
+    "xmcl-runtime-api/src/services/ModpackService.ts"
+  ],
+  "docs.oasis-open.org": [
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "doubao.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "edge.forgecdn.net": [
+    "packages/curseforge/index.ts"
+  ],
+  "electronjs.org": [
+    "xmcl-electron-app/main/ElectronLauncherApp.ts"
+  ],
+  "ely.by": [
+    "xmcl-runtime/elyby/ElyByService.ts"
+  ],
+  "fabricmc.net": [
+    "packages/mod-parser/fabric.ts",
+    "xmcl-keystone-ui/src/components/VersionInputFabric.vue",
+    "xmcl-keystone-ui/src/composables/modWizard.ts"
+  ],
+  "fe3.delivery.mp.microsoft.com": [
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "files.minecraftforge.net": [
+    "mock/versions/1.14.4-forge-28.0.47/1.14.4-forge-28.0.47.json",
+    "mock/versions/1.7.10-Forge10.13.3.1400-1.7.10/1.7.10-Forge10.13.3.1400-1.7.10.json",
+    "packages/core/version.ts",
+    "packages/installer/forge.browser.ts",
+    "packages/installer/forge.ts",
+    "xmcl-keystone-ui/src/composables/modWizard.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "files.multimc.org": [
+    "packages/installer/forge.ts"
+  ],
+  "flintmc.net": [
+    "packages/installer/labymod.browser.ts"
+  ],
+  "gemini.google.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "github.com": [
+    ".github/actions/patch-release-note/index.js",
+    ".github/actions/prepare-pr/index.ts",
+    ".github/workflows/deploy-release.yml",
+    "installer/install.ps1",
+    "installer/install.sh",
+    "packages/bytebuffer/index.ts",
+    "packages/core/launch.ts",
+    "packages/game-data/level.ts",
+    "packages/instance/modpack.ts",
+    "packages/mod-parser/fabric.ts",
+    "packages/mod-parser/forge.ts",
+    "packages/user/yggdrasil.ts",
+    "packages/wrtc-multiplayer/lib/NodeDataChannel.ts",
+    "packages/yauzl/index.d.ts",
+    "packages/yauzl/index.js",
+    "scripts/docs.ts",
+    "scripts/post-screenshots.sh",
+    "xmcl-electron-app/build/appinstaller-builder.ts",
+    "xmcl-electron-app/main/ServerService.ts",
+    "xmcl-electron-app/main/utils/updater.ts",
+    "xmcl-keystone-ui/src/components/VersionInputForge.vue",
+    "xmcl-keystone-ui/src/components/VersionInputNeoForged.vue",
+    "xmcl-keystone-ui/src/composables/appDropHandler.ts",
+    "xmcl-keystone-ui/src/views/SettingUpdateInfoDialog.vue",
+    "xmcl-runtime-api/src/services/LaunchService.ts",
+    "xmcl-runtime-api/src/util/object.ts",
+    "xmcl-runtime/encoding/encodingWorkerEntry.ts",
+    "xmcl-runtime/moddb/databaseDownload.ts",
+    "xmcl-runtime/nativeReplacer/pluginNativeReplacer.ts"
+  ],
+  "gitlab.com": [
+    "xmcl-keystone-ui/src/composables/appDropHandler.ts"
+  ],
+  "go.microsoft.com": [
+    ".vscode/extensions.json",
+    ".vscode/launch.json",
+    ".vscode/tasks.json"
+  ],
+  "json.schemastore.org": [
+    ".vscode/settings.json"
+  ],
+  "laby-releases.s3.de.io.cloud.ovh.net": [
+    "packages/installer/labymod.browser.ts",
+    "packages/installer/labymod.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "launcher": [
+    "packages/instance/parsers/modrinth_parser.ts",
+    "packages/resource/core/migrate.ts",
+    "xmcl-keystone-ui/src/components/AppChangeInstanceIconCard.vue",
+    "xmcl-keystone-ui/src/components/AppImageDialog.vue",
+    "xmcl-keystone-ui/src/components/UserSkin.vue",
+    "xmcl-keystone-ui/src/components/UserSkinLibraryDialog.vue",
+    "xmcl-keystone-ui/src/composables/theme.ts",
+    "xmcl-keystone-ui/src/util/blockTexture.ts",
+    "xmcl-keystone-ui/src/views/BaseSettingAppearance.vue",
+    "xmcl-keystone-ui/src/views/Blueprint.vue",
+    "xmcl-keystone-ui/src/views/Setup.vue",
+    "xmcl-runtime-api/src/services/InstanceThemeService.ts",
+    "xmcl-runtime/app/pluginMediaProtocol.ts",
+    "xmcl-runtime/infra/image_store.ts",
+    "xmcl-runtime/instance/InstanceBlueprintsService.ts",
+    "xmcl-runtime/instance/InstanceScreenshotService.ts",
+    "xmcl-runtime/instance/InstanceService.ts",
+    "xmcl-runtime/instance/InstanceThemeService.ts",
+    "xmcl-runtime/instance/instanceIcon.ts",
+    "xmcl-runtime/save/save.ts",
+    "xmcl-runtime/theme/ThemeService.ts",
+    "xmcl-runtime/user/LocalSkinService.ts",
+    "xmcl-runtime/user/UserService.ts",
+    "xmcl-runtime/user/user.ts"
+  ],
+  "launcher.mojang.com": [
+    "mock/versions/1.14.4/1.14.4.json",
+    "mock/versions/1.17.1/1.17.1.json",
+    "mock/versions/1.7.10/1.7.10.json",
+    "xmcl-runtime/java/installDefaultJava.ts"
+  ],
+  "launchercontent.mojang.com": [
+    "xmcl-keystone-ui/src/composables/mojangNews.ts"
+  ],
+  "launchermeta.mojang.com": [
+    "mock/versions/1.14.4/1.14.4.json",
+    "mock/versions/1.17.1/1.17.1.json",
+    "mock/versions/1.7.10/1.7.10.json",
+    "packages/installer/java-runtime.browser.ts",
+    "packages/installer/minecraft.browser.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "learn.microsoft.com": [
+    "xmcl-runtime/user/accountSystems/MicrosoftAccountSystem.ts"
+  ],
+  "lf-flow-web-cdn.doubao.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "libraries.minecraft.net": [
+    "mock/versions/1.14.4-forge-28.0.47/1.14.4-forge-28.0.47.json",
+    "mock/versions/1.14.4/1.14.4.json",
+    "mock/versions/1.17.1-forge-37.0.97/1.17.1-forge-37.0.97.json",
+    "mock/versions/1.17.1/1.17.1.json",
+    "mock/versions/1.7.10/1.7.10.json",
+    "packages/core/version.ts",
+    "xmcl-runtime/nativeReplacer/natives.json"
+  ],
+  "littleskin.cn": [
+    "xmcl-runtime/littleSkin/LittleSkinClient.ts",
+    "xmcl-runtime/littleSkin/LittleSkinUserService.ts",
+    "xmcl-runtime/user/YggdrasilSeriveRegistry.ts",
+    "xmcl-runtime/user/utils/userData.ts"
+  ],
+  "localhost": [
+    "packages/discord-rpc/Client.ts",
+    "packages/multiplayer-core/lib/peerDownload.ts",
+    "xmcl-electron-app/main/ElectronController.ts",
+    "xmcl-electron-app/main/index.dev.ts",
+    "xmcl-electron-app/plugins/esbuild.renderer.plugin.ts",
+    "xmcl-runtime/launch/LaunchService.ts",
+    "xmcl-runtime/littleSkin/LittleSkinUserService.ts",
+    "xmcl-runtime/peer/PeerService.ts",
+    "xmcl-runtime/user/pluginOfficialUserApi.ts",
+    "xmcl-runtime/xmclAccount/XmclAccountService.ts",
+    "xmcl-runtime/yggdrasilServer/pluginYggdrasilHandler.ts"
+  ],
+  "login.microsoftonline.com": [
+    "xmcl-runtime/user/accountSystems/MicrosoftOAuthClient.ts"
+  ],
+  "maven.apache.org": [
+    "packages/mod-parser/quilt.ts"
+  ],
+  "maven.fabricmc.net": [
+    "packages/installer/fabric.ts"
+  ],
+  "maven.minecraftforge.net": [
+    "mock/versions/1.17.1-forge-37.0.97/1.17.1-forge-37.0.97.json",
+    "packages/installer/forge.browser.ts"
+  ],
+  "maven.neoforged.net": [
+    "packages/installer/neoforge.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "mc-heads.net": [
+    "xmcl-keystone-ui/src/components/MinecraftFriendRow.vue",
+    "xmcl-keystone-ui/src/views/AppMinecraftFriendsDialog.vue"
+  ],
+  "mediafiles.forgecdn.net": [
+    "packages/curseforge/index.ts"
+  ],
+  "mediafilez.forgecdn.net": [
+    "xmcl-runtime/instance/InstanceSavesService.ts"
+  ],
+  "meta.fabricmc.net": [
+    "packages/installer/fabric.browser.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "meta.quiltmc.org": [
+    "packages/installer/quilt.browser.ts",
+    "xmcl-runtime/install/VersionMetadataService.ts"
+  ],
+  "minecraft.gamepedia.com": [
+    "packages/text-component/index.ts"
+  ],
+  "minecraft.net": [
+    "xmcl-keystone-ui/src/components/VersionInputMinecraft.vue"
+  ],
+  "mirrors.tuna.tsinghua.edu.cn": [
+    "xmcl-runtime/java/java.ts"
+  ],
+  "modrinth.com": [
+    "xmcl-keystone-ui/src/components/BaseSettingModrinthProjectCard.vue",
+    "xmcl-keystone-ui/src/composables/modrinth.ts",
+    "xmcl-keystone-ui/src/composables/modrinthProjectDetailData.ts",
+    "xmcl-keystone-ui/src/views/AppModrinthVersionPublishDialog.vue",
+    "xmcl-keystone-ui/src/views/BaseSettingModrinthProject.vue",
+    "xmcl-keystone-ui/src/views/HomeFooterCard.vue",
+    "xmcl-keystone-ui/src/views/ShaderPack.vue",
+    "xmcl-keystone-ui/src/views/StoreProjectModrinth.vue",
+    "xmcl-runtime/user/utils/loginModrinth.ts"
+  ],
+  "mrarm.io": [
+    "xmcl-runtime/bedrock/versionList.ts"
+  ],
+  "my.minecraft.net": [
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue"
+  ],
+  "neoforge.org": [
+    "xmcl-keystone-ui/src/composables/modWizard.ts"
+  ],
+  "nodejs.org": [
+    "packages/core/launch.ts"
+  ],
+  "npmmirror.com": [
+    "installer/install.ps1",
+    "installer/install.sh"
+  ],
+  "opensource.org": [
+    "xmcl-keystone-ui/src/components/particle.js"
+  ],
+  "optifine.net": [
+    "packages/mod-parser/forge.ts",
+    "xmcl-keystone-ui/src/views/ShaderPack.vue"
+  ],
+  "optifined.net": [
+    "xmcl-electron-app/main/controllers/optifine.ts",
+    "xmcl-electron-app/preload/optifine.ts"
+  ],
+  "presence.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "profile.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "programmingthomas.wordpress.com": [
+    "xmcl-keystone-ui/src/components/particle.js"
+  ],
+  "quiltmc.org": [
+    "xmcl-keystone-ui/src/components/VersionInputQuilt.vue",
+    "xmcl-keystone-ui/src/composables/modWizard.ts"
+  ],
+  "raw.githubusercontent.com": [
+    "xmcl-runtime/java/zulu.ts"
+  ],
+  "registry.npmjs.org": [
+    ".github/workflows/core-release.yml",
+    ".github/workflows/deploy-release.yml",
+    "xmcl-electron-app/build/koffi.ts"
+  ],
+  "registry.npmmirror.com": [
+    "installer/install.ps1",
+    "installer/install.sh",
+    "xmcl-electron-app/main/utils/updater.ts",
+    "xmcl-runtime/infra/plugins/gfw.ts"
+  ],
+  "registry.npmmirror.com.": [
+    "installer/install.ps1"
+  ],
+  "repo1.maven.org": [
+    "packages/installer/libraries.ts",
+    "xmcl-runtime/nativeReplacer/natives.json"
+  ],
+  "resources.download.minecraft.net": [
+    "packages/installer/assets.ts"
+  ],
+  "schemas.microsoft.com": [
+    "xmcl-electron-app/build/appinstaller-builder.ts",
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "schemas.xmlsoap.org": [
+    "packages/nat-api/lib/device.ts"
+  ],
+  "sessionserver.mojang.com": [
+    "xmcl-runtime/user/LocalSkinService.ts",
+    "xmcl-runtime/user/accountSystems/MicrosoftAccountSystem.ts"
+  ],
+  "signaling.xmcl.app": [
+    "xmcl-runtime-api/src/services/XmclApiEndpoints.ts"
+  ],
+  "signup.live.com": [
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue"
+  ],
+  "skin.mualliance.ltd": [
+    "xmcl-runtime/user/NodeSystemOptions.ts",
+    "xmcl-runtime/user/YggdrasilSeriveRegistry.ts"
+  ],
+  "skin.prinzeugen.net": [
+    "xmcl-runtime/user/YggdrasilSeriveRegistry.ts"
+  ],
+  "stackoverflow.com": [
+    "packages/client/packet.ts",
+    "xmcl-keystone-ui/src/components/UserSkinImportUrlForm.vue",
+    "xmcl-keystone-ui/src/components/particle.js"
+  ],
+  "start.ui.xboxlive.com": [
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue"
+  ],
+  "static.azul.com": [
+    "xmcl-runtime/java/zulu.json"
+  ],
+  "t.me": [
+    "xmcl-keystone-ui/src/components/FeedbackCard.vue",
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue",
+    "xmcl-keystone-ui/src/util/crashPrompt.ts",
+    "xmcl-keystone-ui/src/views/AppFeedbackDialog.vue",
+    "xmcl-keystone-ui/src/views/AppUnauthenticatedWarningDialog.vue",
+    "xmcl-keystone-ui/src/views/SettingAbout.vue"
+  ],
+  "theperfectlyawesomelicense.com": [
+    "packages/mod-parser/quilt.ts"
+  ],
+  "tlu.dl.delivery.mp.microsoft.com": [
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "user.auth.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "wiki.vg": [
+    "packages/client/status.ts",
+    "packages/user/mojang.ts",
+    "packages/user/yggdrasil.ts"
+  ],
+  "www.apache.org": [
+    "packages/bytebuffer/index.ts",
+    "packages/semver/operators.ts",
+    "packages/semver/range.ts",
+    "packages/semver/semver.ts",
+    "xmcl-runtime-api/src/util/mavenVersion.ts"
+  ],
+  "www.creativemechanicserver.com": [
+    "xmcl-runtime/market/BlueprintMarketService.ts"
+  ],
+  "www.curseforge.com": [
+    "xmcl-keystone-ui/locales/en.yaml",
+    "xmcl-keystone-ui/locales/ru.yaml",
+    "xmcl-keystone-ui/locales/zh-CN.yaml",
+    "xmcl-keystone-ui/src/views/ShaderPack.vue",
+    "xmcl-runtime-api/src/services/InstanceSavesService.ts"
+  ],
+  "www.google.com": [
+    "xmcl-runtime/infra/plugins/gfw.ts"
+  ],
+  "www.gstatic.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "www.jsweet.org": [
+    "packages/asm/libs/AnnotationVisitor.ts",
+    "packages/asm/libs/AnnotationWriter.ts",
+    "packages/asm/libs/Attribute.ts",
+    "packages/asm/libs/ByteVector.ts",
+    "packages/asm/libs/ClassReader.ts",
+    "packages/asm/libs/ClassVisitor.ts",
+    "packages/asm/libs/ClassWriter.ts",
+    "packages/asm/libs/ClassWriterConstant.ts",
+    "packages/asm/libs/Context.ts",
+    "packages/asm/libs/CurrentFrame.ts",
+    "packages/asm/libs/Edge.ts",
+    "packages/asm/libs/FieldVisitor.ts",
+    "packages/asm/libs/FieldWriter.ts",
+    "packages/asm/libs/Frame.ts",
+    "packages/asm/libs/Handle.ts",
+    "packages/asm/libs/Item.ts",
+    "packages/asm/libs/Label.ts",
+    "packages/asm/libs/MethodVisitor.ts",
+    "packages/asm/libs/MethodWriter.ts",
+    "packages/asm/libs/Opcodes.ts",
+    "packages/asm/libs/Type.ts",
+    "packages/asm/libs/TypePath.ts",
+    "packages/asm/libs/TypeReference.ts"
+  ],
+  "www.labymod.net": [
+    "xmcl-keystone-ui/src/components/VersionInputLabymod.vue"
+  ],
+  "www.mcmod.cn": [
+    "xmcl-keystone-ui/src/composables/useMarketRoute.ts"
+  ],
+  "www.mcschematic.top": [
+    "xmcl-runtime/market/BlueprintMarketService.ts"
+  ],
+  "www.microsoft.com": [
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "www.minecraft-schematics.com": [
+    "xmcl-runtime/market/BlueprintMarketService.ts"
+  ],
+  "www.npmjs.com": [
+    "packages/core/launch.ts",
+    "packages/discord-rpc/utils/TypedEmitter.ts",
+    "packages/installer/utils.ts"
+  ],
+  "www.optifine.net": [
+    "xmcl-keystone-ui/src/components/VersionInputOptifine.vue",
+    "xmcl-keystone-ui/src/views/ModDetailOptifine.vue"
+  ],
+  "www.patreon.com": [
+    "mock/versions/1.14.4-forge-28.0.47/1.14.4-forge-28.0.47.json",
+    "mock/versions/1.17.1-forge-37.0.97/1.17.1-forge-37.0.97.json"
+  ],
+  "www.tongyi.com": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ],
+  "www.w3.org": [
+    "xmcl-keystone-ui/src/components/CurseforgeIcon.vue",
+    "xmcl-keystone-ui/src/components/DiscordIcon.vue",
+    "xmcl-keystone-ui/src/components/FTBIcon.vue",
+    "xmcl-keystone-ui/src/components/GoogleIcon.vue",
+    "xmcl-keystone-ui/src/components/JarFileIcon.vue",
+    "xmcl-keystone-ui/src/components/MicrosoftIcon.vue",
+    "xmcl-keystone-ui/src/components/ModrinthIcon.vue",
+    "xmcl-keystone-ui/src/components/PackageFileIcon.vue",
+    "xmcl-keystone-ui/src/components/RedditIcon.vue",
+    "xmcl-keystone-ui/src/components/ZipFileIcon.vue",
+    "xmcl-keystone-ui/src/views/HomeGrid.vue",
+    "xmcl-runtime/bedrock/fe3.ts"
+  ],
+  "x-access-token": [
+    ".github/workflows/build.yml"
+  ],
+  "xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "xmcl-core-api.azurewebsites.net": [
+    ".github/workflows/deploy-release.yml",
+    "xmcl-runtime/infra/plugins/flights.ts"
+  ],
+  "xmcl.app": [
+    ".github/workflows/build.yml",
+    ".github/workflows/deploy-release.yml",
+    "xmcl-keystone-ui/src/components/UserLoginForm.vue",
+    "xmcl-keystone-ui/src/views/BaseSettingSync.vue",
+    "xmcl-keystone-ui/src/views/SettingUpdateInfoDialog.vue",
+    "xmcl-runtime-api/src/util/sdp.ts",
+    "xmcl-runtime/user/pluginOfficialUserApi.ts"
+  ],
+  "xsts.auth.xboxlive.com": [
+    "packages/user/microsoft.ts"
+  ],
+  "z-cdn.chatglm.cn": [
+    "xmcl-keystone-ui/src/components/AppCrashAIHint.vue"
+  ]
+}

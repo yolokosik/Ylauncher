@@ -1,0 +1,226 @@
+[
+  {
+    "file": ".githooks/pre-commit",
+    "change": "added"
+  },
+  {
+    "file": ".github/dependabot.yml",
+    "change": "added"
+  },
+  {
+    "file": ".github/workflows/core-build.yml",
+    "change": "modified"
+  },
+  {
+    "file": ".github/workflows/release.yml",
+    "change": "modified"
+  },
+  {
+    "file": ".github/workflows/security.yml",
+    "change": "added"
+  },
+  {
+    "file": ".gitignore",
+    "change": "modified"
+  },
+  {
+    "file": "AUDIT-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "CHANGELOG.md",
+    "change": "added"
+  },
+  {
+    "file": "PRIVACY-TECHNICAL-RU.md",
+    "change": "added"
+  },
+  {
+    "file": "README.md",
+    "change": "modified"
+  },
+  {
+    "file": "RELEASE-CHECKLIST-RU.md",
+    "change": "added"
+  },
+  {
+    "file": "audit/ARCHITECTURE-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "audit/CHANGES-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "audit/CHANGES.json",
+    "change": "modified"
+  },
+  {
+    "file": "audit/DEPENDENCIES-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "audit/EXTERNAL-SERVICES-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "audit/INTEGRITY.json",
+    "change": "added"
+  },
+  {
+    "file": "audit/PHASE2-CHANGES.json",
+    "change": "added"
+  },
+  {
+    "file": "audit/diff-check.json",
+    "change": "added"
+  },
+  {
+    "file": "audit/package-inventory.json",
+    "change": "modified"
+  },
+  {
+    "file": "audit/secret-scan.json",
+    "change": "modified"
+  },
+  {
+    "file": "audit/validation-results.json",
+    "change": "modified"
+  },
+  {
+    "file": "e2e/fixtures/packaged.ts",
+    "change": "modified"
+  },
+  {
+    "file": "package.json",
+    "change": "modified"
+  },
+  {
+    "file": "pnpm-lock.yaml",
+    "change": "modified"
+  },
+  {
+    "file": "pnpm-workspace.yaml",
+    "change": "modified"
+  },
+  {
+    "file": "scripts/check-secrets.mjs",
+    "change": "added"
+  },
+  {
+    "file": "scripts/check-secrets.test.mjs",
+    "change": "added"
+  },
+  {
+    "file": "scripts/lib/asar.mjs",
+    "change": "added"
+  },
+  {
+    "file": "scripts/verify-release.mjs",
+    "change": "added"
+  },
+  {
+    "file": "scripts/verify-release.test.mjs",
+    "change": "added"
+  },
+  {
+    "file": "scripts/windows-installer-smoke.ps1",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-electron-app/build/electron-builder.config.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-electron-app/main/ElectronController.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-electron-app/main/index.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-electron-app/main/update-supervisor.cjs",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-electron-app/main/update-supervisor.test.mjs",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-electron-app/main/utils/updatePolicy.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-electron-app/main/utils/updateTransaction.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-electron-app/main/utils/updateTransaction.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-electron-app/main/utils/updater.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-electron-app/package.json",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-keystone-ui/package.json",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/app/BaseService.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/presence/PresenceService.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/presence/PresenceService.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/settings/SettingsPersistence.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/settings/SettingsPersistence.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/settings/pluginSettings.test.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/settings/pluginSettings.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/util/redactDiagnostics.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/util/redactDiagnostics.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/localSigningKeys.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/localSigningKeys.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/pluginYggdrasilHandler.test.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/pluginYggdrasilHandler.ts",
+    "change": "modified"
+  }
+]

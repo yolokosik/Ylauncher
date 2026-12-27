@@ -1,0 +1,254 @@
+/* Isolated design experiment. Removing .ylauncher-next restores the original UI. */
+.ylauncher-next {
+  --yl-canvas: #f4f6fa; --yl-sidebar: #fff; --yl-surface: #fff;
+  --yl-surface-hover: #edf2f9; --yl-border: #d7dfea; --yl-text: #162337;
+  --yl-muted: #53627a; --yl-accent: #2163c7; --yl-accent-soft: #e5edfb;
+  --v-theme-primary: 33, 99, 199;
+  color: var(--yl-text); background: var(--yl-canvas) !important;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+.ylauncher-next.dark {
+  --yl-canvas: #10141e; --yl-sidebar: #141924; --yl-surface: #191f2c;
+  --yl-surface-hover: #242e40; --yl-border: #303b50; --yl-text: #eef2fa;
+  --yl-muted: #a2aec4; --yl-accent: #8cb7ff; --yl-accent-soft: #22334f;
+  --v-theme-primary: 140, 183, 255;
+}
+.ylauncher-next .v-application__wrap { min-height: 0; height: 100vh; }
+.ylauncher-next .app-layout { min-height: 0; overflow: hidden; background: var(--yl-canvas); }
+.ylauncher-next .app-layout > main { min-width: 0; background: var(--yl-canvas); }
+.ylauncher-next .header-overlay { display: none; }
+.ylauncher-next .v-system-bar { height: 38px !important; max-height: 38px !important; min-height: 38px; padding-left: 12px !important; border-bottom: 1px solid var(--yl-border); background: var(--yl-sidebar) !important; color: var(--yl-muted); }
+.ylauncher-next .yolokosik-title { font-family: inherit; font-size: 14px; color: var(--yl-muted); letter-spacing: .03em; }
+.ylauncher-next .yl-sidebar { flex: 0 0 228px; width: 228px; min-height: 0; display: flex; flex-direction: column; border-right: 1px solid var(--yl-border); padding: 23px 12px 12px; background: var(--yl-sidebar); z-index: 3; }
+.ylauncher-next a { text-decoration: none; }
+.yl-brand { display: flex; gap: 11px; align-items: center; margin: 0 10px 20px; color: var(--yl-text); min-height: 44px; }
+.yl-brand-mark { display: grid; place-items: center; position: relative; width: 38px; height: 38px; flex-shrink: 0; border-radius: 11px; background: #80afff; color: #10223f; font-size: 25px; font-weight: 850; letter-spacing: -4px; padding-right: 5px; }
+.yl-brand-mark > span { font-size: 20px; position: absolute; bottom: 1px; right: 7px; }
+.yl-brand-copy { font-size: 19px; font-weight: 750; letter-spacing: -.6px; }
+.yl-nav { overflow-y: auto; min-height: 0; scrollbar-width: thin; }
+.yl-nav-item { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 9px 12px; margin: 0; border-radius: 8px; border: 1px solid transparent; color: var(--yl-muted); font-size: 14px; font-weight: 550; text-align: left; transition: background .15s, color .15s; }
+.yl-nav-item > .v-icon { flex-shrink: 0; }
+.yl-nav-item:hover { background: var(--yl-surface-hover); color: var(--yl-text); }
+.yl-nav-item.is-active { color: var(--yl-accent); background: var(--yl-accent-soft); border-color: color-mix(in srgb, var(--yl-accent) 22%, transparent); }
+.yl-nav-caption { margin: 20px 12px 8px; font-size: 14px; letter-spacing: .6px; font-weight: 650; color: var(--yl-muted); }
+.yl-sidebar-bottom { margin-top: auto; padding-top: 8px; }
+.yl-account { display: flex; align-items: center; gap: 10px; padding: 10px 4px 2px; margin-top: 8px; border-top: 1px solid var(--yl-border); color: var(--yl-text); min-height: 58px; }
+.yl-account-avatar { border-radius: 7px; overflow: hidden; flex-shrink: 0; }
+.yl-account > span { min-width: 0; flex: 1; }
+.yl-account strong { font-size: 14px; font-weight: 650; display: block; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.yl-account small { display: block; font-size: 14px; color: var(--yl-muted); margin-top: 3px; }
+.yl-page { padding: 27px 32px 32px; width: 100%; max-width: 1440px; margin: 0 auto; color: var(--yl-text); }
+.yl-page-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.yl-eyebrow { color: var(--yl-muted); letter-spacing: 1px; font-size: 14px; line-height: 1.5; font-weight: 650; margin-bottom: 9px !important; }
+.yl-page-heading h1 { font-size: clamp(23px, 2.4vw, 32px); font-weight: 720; letter-spacing: -.9px; line-height: 1.25; overflow-wrap: anywhere; margin-bottom: 8px; }
+.yl-page-heading p:not(.yl-eyebrow) { color: var(--yl-muted); font-size: 14px; line-height: 1.55; }
+.yl-heading-dot { color: var(--yl-accent); }
+.yl-icon-button { width: 44px; height: 44px; display: inline-grid; place-items: center; color: var(--yl-muted); border: 1px solid var(--yl-border); border-radius: 9px; flex-shrink: 0; }
+.yl-icon-button:hover { background: var(--yl-surface-hover); color: var(--yl-text); }
+.yl-hero { position: relative; border: 1px solid var(--yl-border); border-radius: 12px; overflow: hidden; background: #16222b; color: #fff; }
+.yl-hero::before { position: absolute; content: ''; inset: 0; background-image: linear-gradient(90deg, #08131ee8 0%, #0d1a2670 48%, #07121b70 100%), url('./ylauncher-valley.webp'); background-position: center, center 48%; background-size: cover; }
+.yl-hero-content { position: relative; min-height: 222px; padding: 26px 28px 25px; display: flex; align-items: flex-start; flex-direction: column; justify-content: center; }
+.yl-hero-label { display: flex; gap: 7px; align-items: center; font-size: 14px; color: #d5e3ed; margin-bottom: 14px; }
+.yl-hero-label > span { width: 6px; height: 6px; border-radius: 50%; background: #91d9c5; }
+.yl-hero h2 { font-size: clamp(26px, 3.6vw, 43px); line-height: 1.1; font-weight: 750; letter-spacing: -1.2px; max-width: 90%; overflow-wrap: anywhere; }
+.yl-hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 13px; }
+.yl-hero-meta > span { font-size: 14px; border: 1px solid #b4d5e340; background: #0d1d2b99; color: #e3eef6; padding: 4px 8px; border-radius: 5px; }
+.yl-hero-content > p { max-width: 430px; font-size: 14px; color: #d5e3ed; margin-top: 16px; line-height: 1.6; }
+.yl-hero-link { display: flex; align-items: center; gap: 6px; color: #dae9f5; font-size: 14px; margin-top: 17px; min-height: 24px; }
+.yl-hero-link:hover { color: #fff; text-decoration: underline !important; }
+.yl-hero-footer { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 82px; padding: 16px 22px; background: #111e2be8; border-top: 1px solid #b4d5e32b; }
+.yl-hero-footer-info { display: flex; gap: 12px; align-items: center; min-width: 0; color: #bcd1e7; }
+.yl-hero-footer-info strong { display: block; color: #f1f6ff; font-size: 14px; font-weight: 650; }
+.yl-hero-footer-info small { display: block; margin-top: 3px; font-size: 14px; }
+.yl-home-lower { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; margin-top: 26px; }
+.yl-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; min-height: 24px; }
+.yl-section-heading h2 { font-size: 15px; font-weight: 650; }
+.yl-section-heading h2 > span { font-size: 14px; font-weight: 500; color: var(--yl-muted); margin-left: 5px; }
+.yl-section-heading a { display: flex; gap: 5px; align-items: center; color: var(--yl-accent); font-size: 14px; min-height: 30px; }
+.yl-instance-list { display: grid; gap: 8px; }
+.yl-instance-card { display: flex; align-items: stretch; min-width: 0; border: 1px solid var(--yl-border); background: var(--yl-surface); border-radius: 9px; overflow: hidden; transition: border-color .15s, background .15s; }
+.yl-instance-card:hover { border-color: var(--yl-accent); }
+.yl-instance-card.is-selected { border-color: color-mix(in srgb, var(--yl-accent) 65%, var(--yl-border)); }
+.yl-instance-card.is-running { border-color: color-mix(in srgb, #38b778 65%, var(--yl-border)); }
+.yl-instance-open { display: flex; align-items: center; gap: 12px; padding: 12px 8px 12px 12px; text-align: left; flex: 1; min-width: 0; min-height: 70px; cursor: pointer; }
+.yl-instance-menu-btn { display: inline-grid; place-items: center; width: 38px; flex-shrink: 0; border: 0; border-left: 1px solid transparent; background: transparent; color: var(--yl-muted); cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.yl-instance-menu-btn:hover { background: var(--yl-surface-hover); color: var(--yl-text); border-left-color: var(--yl-border); }
+.yl-instance-art { position: relative; display: grid; place-items: center; flex-shrink: 0; width: 42px; height: 42px; border-radius: 8px; background: var(--yl-surface-hover); overflow: hidden; }
+.yl-instance-art img { width: 30px; height: 30px; object-fit: contain; }
+.yl-instance-status { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.52); }
+.yl-instance-status.is-running { inset: auto 2px 2px auto; width: 18px; height: 18px; border-radius: 50%; background: #2ea96c; border: 2px solid var(--yl-surface); }
+.yl-instance-info { min-width: 0; flex: 1; }
+.yl-instance-title-row { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.yl-instance-info strong { display: block; font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--yl-text); }
+.yl-instance-pin { color: var(--yl-accent); flex-shrink: 0; }
+.yl-instance-info small { display: block; font-size: 13px; margin-top: 3px; color: var(--yl-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.yl-instance-meta { font-size: 12px !important; opacity: 0.82; }
+.yl-instance-meta.is-live { color: #2ea96c !important; font-weight: 600; opacity: 1; }
+.yl-create-instance { display: flex; justify-content: center; align-items: center; gap: 8px; width: 100%; min-height: 44px; margin-top: 9px; border: 1px dashed var(--yl-border); border-radius: 8px; font-size: 14px; color: var(--yl-muted); }
+.yl-create-instance:hover { color: var(--yl-accent); border-color: var(--yl-accent); background: var(--yl-accent-soft); }
+.yl-quick-access { padding-top: 5px; }
+.yl-quick-access > .yl-eyebrow { margin-bottom: 15px !important; }
+.yl-quick-card { display: flex; align-items: center; gap: 12px; border: 1px solid var(--yl-border); border-radius: 9px; padding: 14px 13px; margin-bottom: 9px; background: var(--yl-surface); color: var(--yl-text); }
+.yl-quick-card:hover { background: var(--yl-surface-hover); border-color: var(--yl-accent); }
+.yl-quick-icon { width: 38px; height: 38px; flex-shrink: 0; border-radius: 9px; display: grid; place-items: center; background: #3d7e6e30; color: #95dbc8; }
+.yl-quick-icon-blue { background: #4774b82b; color: var(--yl-accent); }
+.yl-quick-icon-purple { background: #7b5cd62b; color: #b7a2ff; }
+.ylauncher-next:not(.dark) .yl-quick-icon { color: #276b58; }
+.ylauncher-next:not(.dark) .yl-quick-icon-purple { color: #5b3ec2; }
+.yl-quick-card > span:nth-child(2) { min-width: 0; }
+.yl-quick-card strong { display: block; font-size: 14px; font-weight: 600; }
+.yl-quick-card small { display: block; font-size: 14px; color: var(--yl-muted); margin-top: 4px; line-height: 1.45; }
+.yl-quick-card > .v-icon { margin-left: auto; flex-shrink: 0; color: var(--yl-muted); }
+.yl-home-tools { justify-content: end; margin-left: auto; max-width: 170px; color: var(--yl-muted); }
+.ylauncher-next .yl-main-launch { --v-theme-primary: 140,183,255; color: #11223b; }
+.ylauncher-next .yl-main-launch .btn-launch { padding-left: 58px !important; padding-right: 58px !important; border-radius: 9px !important; font-size: 16px !important; min-height: 52px; height: 52px !important; font-weight: 700; box-shadow: none; letter-spacing: .02em; }
+.ylauncher-next .yl-main-launch .btn-play-inset, .ylauncher-next .yl-main-launch .btn-menu-inset { background: transparent !important; color: #11223b !important; }
+.ylauncher-next .yl-main-launch .launch-pill { border-radius: 9px; }
+.yl-nav-icon-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.yl-update-dot { position: absolute; top: -2px; right: -2px; width: 8px; height: 8px; border-radius: 50%; background: var(--yl-accent); box-shadow: 0 0 0 2px var(--yl-sidebar); }
+.yl-update-pill { margin-left: auto; font-size: 11px; font-weight: 650; padding: 2px 7px; border-radius: 999px; background: var(--yl-accent-soft); color: var(--yl-accent); flex-shrink: 0; }
+.yl-library-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: center; padding-bottom: 14px; font-size: 14px; color: var(--yl-muted); }
+.yl-library-controls { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.yl-sort-group { display: inline-flex; padding: 3px; border: 1px solid var(--yl-border); border-radius: 8px; background: var(--yl-surface); gap: 2px; }
+.yl-sort-btn { border: 0; background: transparent; color: var(--yl-muted); font-size: 13px; font-weight: 550; padding: 5px 10px; border-radius: 6px; cursor: pointer; transition: background .15s, color .15s; font-family: inherit; }
+.yl-sort-btn:hover { color: var(--yl-text); background: var(--yl-surface-hover); }
+.yl-sort-btn.is-active { background: var(--yl-accent-soft); color: var(--yl-accent); font-weight: 650; }
+.yl-library-count { font-size: 13px; color: var(--yl-muted); font-variant-numeric: tabular-nums; }
+.yl-library-filters { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 18px; }
+.yl-filter-chip { display: inline-flex; align-items: center; gap: 5px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--yl-border); background: var(--yl-surface); color: var(--yl-muted); font-size: 13px; font-weight: 550; cursor: pointer; font-family: inherit; transition: border-color .15s, background .15s, color .15s; }
+.yl-filter-chip:hover { border-color: var(--yl-accent); color: var(--yl-text); background: var(--yl-surface-hover); }
+.yl-filter-chip.is-active { background: var(--yl-accent-soft); border-color: var(--yl-accent); color: var(--yl-accent); font-weight: 650; }
+.yl-search { display: flex; gap: 10px; align-items: center; padding: 0 12px; min-height: 44px; width: min(420px, 100%); flex: 1 1 240px; max-width: 440px; border: 1px solid var(--yl-border); border-radius: 8px; background: var(--yl-surface); }
+.yl-search input { width: 100%; min-width: 0; border: none; outline: none; color: var(--yl-text); font-size: 14px; }
+.yl-search:focus-within { outline: 2px solid var(--yl-accent); outline-offset: 2px; }
+.yl-library-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.yl-library-grid .yl-instance-open { min-height: 92px; }
+.yl-library-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 18px; min-height: 280px; color: var(--yl-muted); }
+.yl-library-empty h2 { color: var(--yl-text); font-size: 22px; }
+.yl-library-empty p { max-width: 460px; line-height: 1.65; font-size: 14px; }
+.yl-empty-text { color: var(--yl-muted); font-size: 14px; line-height: 1.6; padding: 12px 0; }
+.yl-dashboard-return { padding: 12px 24px; }
+.ylauncher-next .header { padding-top: 20px; background: var(--yl-canvas); padding-bottom: 12px; }
+.ylauncher-next .header::before { display: none; }
+.ylauncher-next .header .yolokosik-brand-title, .ylauncher-next .header .yolokosik-brand-sep { display: none; }
+.ylauncher-next .header .home-title { font-size: 26px !important; font-weight: 650; }
+.ylauncher-next .v-btn { text-transform: none; letter-spacing: normal; }
+.ylauncher-next .v-card { box-shadow: none; }
+.ylauncher-next .surface-card, .ylauncher-next .surface-card-subsection { background: var(--yl-surface) !important; border-color: var(--yl-border); }
+.ylauncher-design-preview { --surface-radius: 12px; --surface-dialog-radius: 16px; --surface-menu-item-radius: 7px; --surface-shadow: 0 12px 40px -10px #0005; }
+.ylauncher-next :is(a, button):focus-visible { outline: 2px solid #8cb7ff; outline-offset: -3px; }
+@media (max-width: 1050px) {
+  .yl-page { padding: 24px; }
+  .yl-home-lower { gap: 18px; }
+  .yl-section-heading { flex-wrap: wrap; gap: 0; }
+}
+@media (max-width: 950px) {
+  .ylauncher-next .yl-sidebar { width: 72px; flex-basis: 72px; padding: 18px 8px 10px; }
+  .yl-brand { margin: 0 8px 20px; }
+  .yl-brand-copy, .yl-nav-item > span:not(.yl-nav-icon-wrap), .yl-nav-caption, .yl-account > span, .yl-account > .v-icon { display: none; }
+  .yl-nav-item { justify-content: center; padding: 10px; }
+  .yl-nav { display: flex; flex-direction: column; gap: 3px; }
+  .yl-nav-item:nth-child(4) { margin-top: 20px; }
+  .yl-account { justify-content: center; padding-top: 16px; padding-bottom: 6px; }
+  .yl-hero-content { min-height: 200px; }
+  .yl-home-lower { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (max-height: 560px) {
+  .ylauncher-next .yl-sidebar { padding-top: 10px; }
+  .yl-brand { margin-bottom: 8px; }
+  .yl-nav-caption { margin-top: 14px; }
+  .yl-sidebar-bottom { padding-top: 8px; }
+  .yl-account { margin-top: 5px; }
+  .yl-page { padding-top: 20px; }
+  .yl-hero-content { min-height: 170px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ylauncher-next *, .ylauncher-next *::before, .ylauncher-next *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+
+/* Native controls/headings must not inherit Chromium's button-face and block margins. */
+.v-application.ylauncher-next { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+.ylauncher-next .yl-page :is(h1, h2, p) { margin-top: 0; }
+.ylauncher-next .yl-hero h2 { margin-bottom: 0; }
+.ylauncher-next .yl-section-heading h2 { margin-bottom: 0; }
+.ylauncher-next :is(.yl-instance-open, .yl-icon-button, .yl-create-instance) { background: transparent; font-family: inherit; }
+.ylauncher-next .yl-instance-open { border: 0; color: var(--yl-text); }
+.ylauncher-next .yl-instance-open:hover { background: var(--yl-surface-hover); }
+.yl-nav-item > span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.yl-account small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ylauncher-next .yl-main-launch .btn-play-inset, .ylauncher-next .yl-main-launch .btn-menu-inset { width: 40px !important; height: 40px !important; }
+.ylauncher-next .yl-page-heading > .v-btn { flex-shrink: 0; }
+/* Vuetify applies theme classes on descendants/teleports; scope preview colors there too. */
+.ylauncher-next.dark .v-theme--dark,
+.ylauncher-design-preview .v-overlay.v-theme--dark {
+  --v-theme-primary: 140,183,255; --v-theme-on-primary: 16,34,63;
+}
+.ylauncher-next:not(.dark) .v-theme--light,
+.ylauncher-design-preview .v-overlay.v-theme--light {
+  --v-theme-primary: 33,99,199; --v-theme-on-primary: 255,255,255;
+}
+.ylauncher-design-preview .v-overlay.v-theme--dark { --v-theme-surface: 25,31,44; --v-theme-on-surface: 238,242,250; }
+.ylauncher-design-preview .v-overlay.v-theme--light { --v-theme-surface: 255,255,255; --v-theme-on-surface: 22,35,55; }
+.ylauncher-design-preview .v-overlay .v-card { border-radius: 16px !important; }
+.yl-search input { background: transparent; appearance: none; }
+.yl-search input::placeholder { color: var(--yl-muted); opacity: 1; }
+/* Preserve launch facade semantics; improve the foreground on its existing blue state. */
+.ylauncher-next .yl-main-launch .btn-launch.bg-blue { color: #10223f !important; }
+/* Wider main navigation leaves less room for settings; keep long path actions below text. */
+.ylauncher-next .yl-data-location { flex-wrap: wrap; align-items: flex-start; }
+.ylauncher-next .yl-data-location .setting-item__content { flex-basis: 100%; }
+.ylauncher-next .yl-data-location .setting-item__subtitle { overflow-wrap: anywhere; }
+.ylauncher-next .yl-data-location .setting-item__action { width: 100% !important; min-width: 0; justify-content: flex-start; }
+.ylauncher-next .yl-data-location .setting-item__action > div { flex-wrap: wrap; justify-content: flex-start; }
+
+/* Emerald preset */
+.ylauncher-preset-emerald .ylauncher-next {
+  --yl-canvas: #f2f7f5; --yl-sidebar: #fbfdfc; --yl-surface: #ffffff;
+  --yl-surface-hover: #e4f0eb; --yl-border: #cde0d8; --yl-text: #122d24;
+  --yl-muted: #4b685d; --yl-accent: #1a7355; --yl-accent-soft: #dcf0e8;
+}
+.ylauncher-preset-emerald .ylauncher-next.dark {
+  --yl-canvas: #0c1714; --yl-sidebar: #101f1b; --yl-surface: #152822;
+  --yl-surface-hover: #1f3931; --yl-border: #2c4a40; --yl-text: #eaf6f1;
+  --yl-muted: #9eb9ae; --yl-accent: #6ed7b2; --yl-accent-soft: #1d3c32;
+}
+.ylauncher-preset-emerald .ylauncher-next:not(.dark),
+.ylauncher-preset-emerald .ylauncher-next:not(.dark) .v-theme--light,
+.ylauncher-preset-emerald .v-overlay.v-theme--light {
+  --v-theme-primary: 26, 115, 85; --v-theme-on-primary: 255, 255, 255;
+}
+.ylauncher-preset-emerald .ylauncher-next.dark,
+.ylauncher-preset-emerald .ylauncher-next.dark .v-theme--dark,
+.ylauncher-preset-emerald .v-overlay.v-theme--dark {
+  --v-theme-primary: 110, 215, 178; --v-theme-on-primary: 11, 34, 26;
+}
+.ylauncher-preset-emerald .yl-brand-mark { background: #6ed7b2; color: #0c261d; }
+.ylauncher-preset-emerald .ylauncher-next .yl-main-launch { --v-theme-primary: 110, 215, 178; color: #0b221a; }
+.ylauncher-preset-emerald .ylauncher-next .yl-main-launch .btn-play-inset,
+.ylauncher-preset-emerald .ylauncher-next .yl-main-launch .btn-menu-inset { color: #0b221a !important; }
+
+/* Midnight preset */
+.ylauncher-preset-midnight .ylauncher-next {
+  --yl-canvas: #f4f3fa; --yl-sidebar: #fcfbff; --yl-surface: #ffffff;
+  --yl-surface-hover: #ebe9f7; --yl-border: #d7d3eb; --yl-text: #1b1834;
+  --yl-muted: #5a557a; --yl-accent: #5548c8; --yl-accent-soft: #e7e4fa;
+}
+.ylauncher-preset-midnight .ylauncher-next.dark {
+  --yl-canvas: #0f0e1a; --yl-sidebar: #141224; --yl-surface: #1b1830;
+  --yl-surface-hover: #262244; --yl-border: #36305c; --yl-text: #f0eeff;
+  --yl-muted: #a9a4c9; --yl-accent: #b3a4ff; --yl-accent-soft: #2a2452;
+}
+.ylauncher-preset-midnight .ylauncher-next:not(.dark),
+.ylauncher-preset-midnight .ylauncher-next:not(.dark) .v-theme--light,
+.ylauncher-preset-midnight .v-overlay.v-theme--light {
+  --v-theme-primary: 85, 72, 200; --v-theme-on-primary: 255, 255, 255;
+}
+.ylauncher-preset-midnight .ylauncher-next.dark,
+.ylauncher-preset-midnight .ylauncher-next.dark .v-theme--dark,
+.ylauncher-preset-midnight .v-overlay.v-theme--dark {
+  --v-theme-primary: 179, 164, 255; --v-theme-on-primary: 20, 16, 46;
+}
+.ylauncher-preset-midnight .yl-brand-mark { background: #b3a4ff; color: #19143a; }
+.ylauncher-preset-midnight .ylauncher-next .yl-main-launch { --v-theme-primary: 179, 164, 255; color: #14102e; }
+.ylauncher-preset-midnight .ylauncher-next .yl-main-launch .btn-play-inset,
+.ylauncher-preset-midnight .ylauncher-next .yl-main-launch .btn-menu-inset { color: #14102e !important; }

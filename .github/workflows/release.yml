@@ -1,0 +1,88 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      create_draft:
+        description: 'Create a draft release from the selected version tag (never publish)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: pnpm/action-setup@v6
+      - name: Validate release tag
+        shell: pwsh
+        run: |
+          $version = node -p "require('./xmcl-electron-app/package.json').version"
+          if ($env:GITHUB_REF_TYPE -ne 'tag' -or $env:GITHUB_REF_NAME -cne "v$version") {
+            throw "Select tag v$version matching xmcl-electron-app/package.json"
+          }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm lint
+      - run: pnpm security:secrets
+      - run: pnpm exec vitest run
+      - run: pnpm build:renderer
+      - name: Build Windows installers without publishing
+        run: pnpm build:all
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+          CSC_LINK: ${{ secrets.WINDOWS_CSC_LINK }}
+          CSC_KEY_PASSWORD: ${{ secrets.WINDOWS_CSC_KEY_PASSWORD }}
+          YLAUNCHER_WINDOWS_PUBLISHER: ${{ vars.WINDOWS_PUBLISHER }}
+      - run: pnpm verify:release
+      - run: pnpm e2e:install --frozen-lockfile
+      - run: pnpm --prefix=e2e exec playwright install ffmpeg
+      - name: Test unpacked Windows app
+        run: pnpm test:e2e:release
+      - name: Install, test and uninstall NSIS in a Unicode path
+        shell: pwsh
+        run: ./scripts/windows-installer-smoke.ps1
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ylauncher-windows-${{ github.ref_name }}
+          if-no-files-found: error
+          path: |
+            xmcl-electron-app/build/output/*
+            !xmcl-electron-app/build/output/*-unpacked/**
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: pnpm/action-setup@v6
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm audit --audit-level=high
+  draft:
+    needs: [release, security]
+    if: github.event_name == 'workflow_dispatch' && inputs.create_draft
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: ylauncher-windows-${{ github.ref_name }}
+          path: release-assets
+      - name: Create draft for manual review
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" release-assets/* --verify-tag --draft --title "$RELEASE_TAG" --generate-notes

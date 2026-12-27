@@ -1,0 +1,29 @@
+{
+  "commands": {
+    "install": 0,
+    "yggdrasil-initial": 0,
+    "targeted-initial": 0,
+    "delivery-initial": 0,
+    "check": 0,
+    "lint": 0,
+    "tests": 0,
+    "renderer": 0,
+    "compile": 0,
+    "package": 0,
+    "verify-release": 0,
+    "secrets": 0,
+    "electron-runtime": 127
+  },
+  "tests": {
+    "passed": 1977,
+    "skipped": 23,
+    "filesPassed": 261,
+    "filesSkipped": 7,
+    "newTests": 14
+  },
+  "limitations": [
+    "No real Minecraft rendering/Java game session, Windows installer or OAuth tests in this environment.",
+    "Electron runtime unavailable: libgtk-3.so.0 missing.",
+    "Source manifests, lockfile, license, Vue components and styles byte-identical to previous delivery."
+  ]
+}

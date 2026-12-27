@@ -1,0 +1,1252 @@
+[
+  {
+    "path": ".github/actions/generate-release-note/package.json",
+    "name": "action-generate-release-note",
+    "version": null,
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "@actions/core": "^1.6.0"
+    },
+    "devDependencies": {}
+  },
+  {
+    "path": ".github/actions/get-build-number/package.json",
+    "name": "action-get-build-number",
+    "version": null,
+    "scripts": {},
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  {
+    "path": ".github/actions/patch-release-note/package.json",
+    "name": "action-patch-release-note",
+    "version": null,
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "@actions/core": "^1.6.0"
+    },
+    "devDependencies": {}
+  },
+  {
+    "path": ".github/actions/prepare-pr/package.json",
+    "name": null,
+    "version": null,
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "conventional-recommended-bump": "^6.1.0",
+      "conventional-commits-parser": "^3.2.4",
+      "@types/conventional-recommended-bump": "^6.1.0",
+      "@types/conventional-commits-parser": "^3.0.3",
+      "semver": "^7.5.4",
+      "@types/semver": "^7.3.13",
+      "@types/node": "^24.13.3"
+    },
+    "devDependencies": {
+      "@actions/core": "1.10.0"
+    }
+  },
+  {
+    "path": "e2e/package.json",
+    "name": "@xmcl/e2e",
+    "version": "0.0.0",
+    "scripts": {
+      "test": "playwright test specs/ci",
+      "test:ci": "playwright test specs/ci",
+      "test:showcase": "playwright test specs/showcase",
+      "test:release": "playwright test specs/release",
+      "test:all": "playwright test specs/ci specs/showcase",
+      "test:smoke": "playwright test specs/ci/00-smoke-boot.spec.ts",
+      "test:scratch": "playwright test specs/scratch",
+      "test:ui": "playwright test --ui",
+      "test:headed": "playwright test --headed",
+      "test:update": "playwright test --update-snapshots",
+      "tutorial": "tsx ../scripts/build-tutorial.ts",
+      "report": "playwright show-report"
+    },
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {
+      "@playwright/test": "^1.48.0",
+      "@types/node": "^24.13.3",
+      "tsx": "^4.21.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "package.json",
+    "name": null,
+    "version": "1.0.0",
+    "scripts": {
+      "compile": "pnpm -r compile",
+      "test": "vitest",
+      "build:schema": "pnpm run --prefix=xmcl-runtime-api build:schema",
+      "build": "pnpm run --prefix=xmcl-electron-app build",
+      "build:all": "pnpm run --prefix=xmcl-electron-app build:all",
+      "build:renderer": "pnpm --prefix=xmcl-keystone-ui build",
+      "build:docs": "tsx scripts/docs.ts",
+      "postsign": "pnpm run --prefix=xmcl-electron-app postsign",
+      "check": "pnpm run --prefix=xmcl-runtime-api check && pnpm run --prefix=xmcl-runtime check && pnpm run --prefix=xmcl-electron-app check && pnpm run --prefix=xmcl-keystone-ui check",
+      "dev:main": "pnpm run --prefix=xmcl-electron-app dev",
+      "dev:renderer": "pnpm run --prefix=xmcl-keystone-ui dev",
+      "lint": "oxlint -c ./.oxlintrc.json packages && pnpm run --prefix=xmcl-keystone-ui lint && pnpm run --prefix=xmcl-runtime lint && pnpm run --prefix=xmcl-runtime-api lint && pnpm run --prefix=xmcl-electron-app lint",
+      "i18n": "pnpm run --prefix=xmcl-keystone-ui i18n",
+      "lint:i18n": "pnpm run --prefix=xmcl-keystone-ui lint:i18n",
+      "i18n:remove": "pnpm run --prefix=xmcl-keystone-ui i18n:remove",
+      "i18n:rename": "pnpm run --prefix=xmcl-keystone-ui i18n:rename",
+      "i18n:daemon": "pnpm run --prefix=xmcl-keystone-ui i18n:daemon",
+      "lint:fix": "oxlint -c ./.oxlintrc.json packages --fix && pnpm run --prefix=xmcl-runtime-api lint:fix && pnpm run --prefix=xmcl-runtime lint:fix && pnpm run --prefix=xmcl-electron-app lint:fix && pnpm run --prefix=xmcl-keystone-ui lint:fix",
+      "format": "oxfmt -c ./.oxfmtrc.json packages --write",
+      "coverage": "vitest run --coverage",
+      "test:e2e": "pnpm --prefix=e2e test",
+      "test:e2e:ci": "pnpm --prefix=e2e test:ci",
+      "test:e2e:showcase": "pnpm --prefix=e2e test:showcase",
+      "test:e2e:release": "pnpm --prefix=e2e test:release",
+      "test:e2e:smoke": "pnpm --prefix=e2e test:smoke",
+      "test:e2e:ui": "pnpm --prefix=e2e test:ui",
+      "test:e2e:scratch": "pnpm --prefix=e2e test:scratch",
+      "e2e:install": "pnpm --dir=e2e install",
+      "build:tutorial": "pnpm --prefix=e2e tutorial",
+      "gen:testids": "tsx scripts/gen-testids.ts",
+      "security:secrets": "node scripts/check-secrets.mjs",
+      "verify:release": "node scripts/verify-release.mjs"
+    },
+    "engines": {
+      "node": ">=22.16.0"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@vitest/coverage-v8": "4.1.11",
+      "oxfmt": "^0.48.0",
+      "oxlint": "^1.63.0",
+      "tsx": "^4.21.0",
+      "typedoc": "^0.28.15",
+      "typescript": "^5.9.3",
+      "vitest": "4.1.11"
+    }
+  },
+  {
+    "path": "packages/asm/package.json",
+    "name": "@xmcl/asm",
+    "version": "1.0.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=neutral --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=neutral --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/bore/package.json",
+    "name": "@xmcl/bore",
+    "version": "1.0.0",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/bytebuffer/package.json",
+    "name": "@xmcl/bytebuffer",
+    "version": "0.1.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild index.ts debug.ts hex.ts varint32.ts varint64.ts --platform=neutral --sourcemap --format=cjs --target=node16 --outdir=dist",
+      "build:esm": "esbuild index.ts debug.ts hex.ts varint32.ts varint64.ts --platform=neutral --sourcemap --format=esm --out-extension:.js=.mjs --target=node16 --outdir=dist"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "bytebuffer": "^5.0.1",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/client/package.json",
+    "name": "@xmcl/client",
+    "version": "3.2.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:long --external:@xmcl/* --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:long --external:@xmcl/* --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/bytebuffer": "workspace:^",
+      "@xmcl/nbt": "workspace:^",
+      "@xmcl/text-component": "workspace:^"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/core/package.json",
+    "name": "@xmcl/core",
+    "version": "2.16.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/unzip": "workspace:^"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/curseforge/package.json",
+    "name": "@xmcl/curseforge",
+    "version": "2.2.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts",
+      "build:browser": "esbuild --target=es2020 --sourcemap --alias:undici=undici-shim --format=esm --bundle --outfile=dist/index.browser.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=16.4"
+    },
+    "dependencies": {
+      "undici": "^7.24.0"
+    },
+    "devDependencies": {
+      "esbuild": "^0.25.12",
+      "undici-shim": "workspace:^",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/discord-rpc/package.json",
+    "name": "@xmcl/discord-rpc",
+    "version": "1.1.2",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "discord-api-types": "^0.37.39",
+      "undici": "^7.24.0"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "oxlint": "^1.63.0",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/file-transfer/package.json",
+    "name": "@xmcl/file-transfer",
+    "version": "2.1.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:http-cache-semantics --external:undici --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:http-cache-semantics --external:undici --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "undici": "^7.24.0"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/forge-site-parser/package.json",
+    "name": "@xmcl/forge-site-parser",
+    "version": "2.0.9",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:node-html-parser --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:node-html-parser --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "node-html-parser": "^6.1.5"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/game-data/package.json",
+    "name": "@xmcl/game-data",
+    "version": "1.2.7",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --external:@xmcl/* --platform=neutral --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --external:@xmcl/* --platform=neutral --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/nbt": "workspace:^",
+      "@xmcl/system": "workspace:^"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "tslib": "^2.5.0",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/gamesetting/package.json",
+    "name": "@xmcl/gamesetting",
+    "version": "3.0.4",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=neutral --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=neutral --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/installer/package.json",
+    "name": "@xmcl/installer",
+    "version": "6.3.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:@xmcl/* --external:undici --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:@xmcl/* --external:undici --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/asm": "workspace:^",
+      "@xmcl/core": "workspace:^",
+      "@xmcl/file-transfer": "workspace:^",
+      "@xmcl/forge-site-parser": "workspace:^",
+      "@xmcl/unzip": "workspace:^",
+      "@xmcl/yauzl": "workspace:^",
+      "tar-stream": "^3.1.7",
+      "undici": "^7.24.0",
+      "yazl": "^2.5.1"
+    },
+    "devDependencies": {
+      "@types/tar-stream": "^3.1.3",
+      "@types/node": "^24.13.3",
+      "@types/yazl": "^2.4.5",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/instance/package.json",
+    "name": "@xmcl/instance",
+    "version": "1.2.4",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "@xmcl/core": "workspace:*",
+      "@xmcl/installer": "workspace:*",
+      "@xmcl/utils": "workspace:*",
+      "@types/ssh2": "^1.15.5",
+      "zod": "^4.1.13",
+      "fs-extra": "^11.1.0"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@types/fs-extra": "^11.0.1",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/mod-parser/package.json",
+    "name": "@xmcl/mod-parser",
+    "version": "3.4.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --sourcemap --external:toml --external:@xmcl/* --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --sourcemap --external:toml --external:@xmcl/* --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/asm": "workspace:^",
+      "@xmcl/system": "workspace:^",
+      "smol-toml": "^1.3.1"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/model/package.json",
+    "name": "@xmcl/model",
+    "version": "2.0.6",
+    "scripts": {
+      "build:type": "tsc",
+      "build:esm": "esbuild --target=node16 --platform=browser --external:three --external:@xmcl/* --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@types/three": "^0.150.0",
+      "@xmcl/resourcepack": "workspace:^",
+      "three": "0.156.1"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/modrinth/package.json",
+    "name": "@xmcl/modrinth",
+    "version": "2.5.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --external:undici --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts",
+      "build:browser": "esbuild --target=es2020 --sourcemap --format=esm --alias:undici=undici-shim --bundle --outfile=dist/index.browser.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=16.4"
+    },
+    "dependencies": {
+      "undici": "^7.24.0"
+    },
+    "devDependencies": {
+      "esbuild": "^0.25.12",
+      "undici-shim": "workspace:^",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/multiplayer-core/package.json",
+    "name": "@xmcl/multiplayer-core",
+    "version": "0.2.2",
+    "scripts": {
+      "check": "tsc --project tsconfig.json --noEmit",
+      "fmt": "oxfmt -c ../../.oxfmtrc.json .",
+      "lint": "oxlint -c ../oxlint-config/oxlintrc.json ."
+    },
+    "engines": {},
+    "dependencies": {
+      "@xmcl/runtime-api": "workspace:*"
+    },
+    "devDependencies": {
+      "@xmcl/oxlint-config": "workspace:*",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/nat-api/package.json",
+    "name": "@xmcl/nat-api",
+    "version": "0.4.5",
+    "scripts": {
+      "build:cjs": "esbuild --bundle --outfile=dist/index.js --format=cjs --platform=node --external:default-gateway --external:fast-xml-parser --target=es2020 index.ts",
+      "build:esm": "esbuild --bundle --outfile=dist/index.mjs --external:default-gateway --external:fast-xml-parser --format=esm --platform=node --target=es2020 index.ts",
+      "build:type": "tsc"
+    },
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "dependencies": {
+      "default-gateway": "^6.0.3",
+      "fast-xml-parser": "^5.7.3"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "esbuild": "^0.25.12",
+      "@achingbrain/nat-port-mapper": "4.0.4",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/nbt/package.json",
+    "name": "@xmcl/nbt",
+    "version": "3.0.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts",
+      "build:browser": "esbuild --target=es2020 --external:@xmcl/* --external:pako --sourcemap --format=esm --bundle --outfile=dist/index.browser.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=16.4"
+    },
+    "dependencies": {
+      "@xmcl/bytebuffer": "workspace:^",
+      "pako": "^2.1.0"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@types/pako": "^2.0.0",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/nbt/zlib/package.json",
+    "name": "zlib",
+    "version": "0.0.0",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "pako": "^2.1.0"
+    },
+    "devDependencies": {
+      "@types/pako": "^2.0.0"
+    }
+  },
+  {
+    "path": "packages/oxlint-config/package.json",
+    "name": "@xmcl/oxlint-config",
+    "version": "0.0.1",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "oxlint": "^1.39.0",
+      "oxlint-tsgolint": "^0.11.1"
+    },
+    "devDependencies": {}
+  },
+  {
+    "path": "packages/resource/package.json",
+    "name": "@xmcl/resource",
+    "version": "1.1.4",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@types/fs-extra": "^11.0.1",
+      "typescript": "^5.9.3",
+      "@xmcl/mod-parser": "workspace:*",
+      "@xmcl/game-data": "workspace:*",
+      "@xmcl/system": "workspace:*",
+      "@xmcl/instance": "workspace:*",
+      "@xmcl/resourcepack": "workspace:*",
+      "@xmcl/schematic": "workspace:*",
+      "@xmcl/utils": "workspace:*",
+      "chokidar": "^4.0.3",
+      "file-type": "^21.3.1",
+      "kysely": "^0.28.14",
+      "fs-extra": "^11.1.0",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/resourcepack/package.json",
+    "name": "@xmcl/resourcepack",
+    "version": "1.3.0",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/system": "workspace:^"
+    },
+    "devDependencies": {
+      "esbuild": "^0.25.12",
+      "vitest": "^4.1.0",
+      "@types/node": "^24.13.3"
+    }
+  },
+  {
+    "path": "packages/schematic/package.json",
+    "name": "@xmcl/schematic",
+    "version": "1.0.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:@xmcl/* --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/nbt": "workspace:^"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/semver/package.json",
+    "name": "@xmcl/semver",
+    "version": "0.1.1",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=neutral --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=neutral --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/sqlite/package.json",
+    "name": "@xmcl/sqlite",
+    "version": "0.0.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=node --external:kysely --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=node --external:kysely --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "kysely": "^0.28.14",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/system/package.json",
+    "name": "@xmcl/system",
+    "version": "2.3.0",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --external:@xmcl/yauzl --external:@xmcl/* --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --external:@xmcl/yauzl --external:@xmcl/* --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts",
+      "build:browser": "esbuild --target=es2020 --sourcemap --external:jszip --external:@xmcl/* --format=esm --bundle --outfile=dist/index.browser.mjs index.browser.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/unzip": "workspace:^",
+      "@xmcl/yauzl": "workspace:^",
+      "jszip": "^3.10.1"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/text-component/package.json",
+    "name": "@xmcl/text-component",
+    "version": "2.1.3",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=es2020 --platform=neutral --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=es2020 --platform=neutral --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/undici-shim/package.json",
+    "name": "undici-shim",
+    "version": "0.0.2",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  {
+    "path": "packages/unzip/package.json",
+    "name": "@xmcl/unzip",
+    "version": "2.2.0",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --platform=node --external:@xmcl/yauzl --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --platform=node --external:@xmcl/yauzl --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@xmcl/yauzl": "workspace:^"
+    },
+    "devDependencies": {
+      "@xmcl/oxlint-config": "workspace:^",
+      "esbuild": "^0.25.12",
+      "@types/node": "^24.13.3",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/user-offline-uuid/package.json",
+    "name": "user-offline-uuid",
+    "version": "0.1.0",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "undici": "^7.24.0",
+      "@types/node": "^24.13.3"
+    },
+    "devDependencies": {}
+  },
+  {
+    "path": "packages/user/package.json",
+    "name": "@xmcl/user",
+    "version": "4.4.2",
+    "scripts": {
+      "build:type": "tsc",
+      "build:cjs": "esbuild --target=node16 --external:undici --external:uuid --platform=node --sourcemap --format=cjs --bundle --outfile=dist/index.js index.ts",
+      "build:esm": "esbuild --target=node16 --external:undici --external:uuid --platform=node --sourcemap --format=esm --bundle --outfile=dist/index.mjs index.ts",
+      "build:browser": "esbuild --target=es2020 --sourcemap --external:uuid --alias:undici=undici-shim --format=esm --bundle --outfile=dist/index.browser.mjs index.ts"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "undici": "^7.24.0",
+      "uuid": "^14.0.0"
+    },
+    "devDependencies": {
+      "@types/uuid": "^9.0.1",
+      "esbuild": "^0.25.12",
+      "typescript": "^5.9.3",
+      "user-offline-uuid": "workspace:^",
+      "undici-shim": "workspace:^",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/utils/package.json",
+    "name": "@xmcl/utils",
+    "version": "1.0.1",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {
+      "fs-extra": "^10.1.0",
+      "lodash.throttle": "^4.1.1",
+      "tar-stream": "^3.1.7"
+    },
+    "devDependencies": {
+      "@types/lodash.throttle": "^4.1.7",
+      "@types/node": "^24.13.3",
+      "@types/fs-extra": "^11.0.1",
+      "@types/tar-stream": "^3.1.3",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/worker/package.json",
+    "name": "@xmcl/worker",
+    "version": "1.0.3",
+    "scripts": {
+      "test": "vitest",
+      "test:coverage": "vitest --coverage"
+    },
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@types/fs-extra": "^11.0.1",
+      "typescript": "^5.9.3",
+      "@vitest/coverage-v8": "^4.1.0",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "packages/wrtc-multiplayer/package.json",
+    "name": "@xmcl/wrtc-multiplayer",
+    "version": "0.3.8",
+    "scripts": {
+      "check": "tsc --project tsconfig.json --noEmit",
+      "fmt": "oxfmt -c ../../.oxfmtrc.json .",
+      "lint": "oxlint -c ../oxlint-config/oxlintrc.json ."
+    },
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "dependencies": {
+      "@xmcl/multiplayer-core": "workspace:*",
+      "@xmcl/utils": "workspace:*",
+      "node-datachannel": "0.32.3"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:*",
+      "oxlint": "^1.63.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "packages/yauzl/package.json",
+    "name": "@xmcl/yauzl",
+    "version": "2.10.0",
+    "scripts": {
+      "build:type": "tsc"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "fd-slicer": "~1.1.0",
+      "buffer-crc32": "~0.2.3"
+    },
+    "devDependencies": {
+      "@xmcl/oxlint-config": "workspace:^",
+      "@types/node": "^24.13.3",
+      "typescript": "^5.9.3",
+      "vitest": "^4.1.0"
+    }
+  },
+  {
+    "path": "xmcl-asar/package.json",
+    "name": "@yolo/app",
+    "version": "0.0.0",
+    "scripts": {},
+    "engines": {},
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  {
+    "path": "xmcl-electron-app/package.json",
+    "name": "yolo",
+    "version": "1.0.6",
+    "scripts": {
+      "compile": "cross-env BUILD_TARGET=none tsx build.ts",
+      "build": "cross-env NODE_ENV=production tsx build.ts",
+      "build:all": "cross-env NODE_ENV=production cross-env BUILD_TARGET=all tsx build.ts",
+      "postinstall": "tsx postinstall.ts",
+      "postsign": "tsx postsign.ts",
+      "fmt": "oxfmt -c ../.oxfmtrc.json .",
+      "check": "tsc --noEmit --project tsconfig.json && tsc --noEmit --project preload/tsconfig.json",
+      "dev": "cross-env NODE_ENV=development tsx dev.ts",
+      "lint": "oxlint -c ./node_modules/@xmcl/oxlint-config/oxlintrc.json .",
+      "lint:fix": "npm run lint -- --fix"
+    },
+    "engines": {
+      "node": ">=22.16.0"
+    },
+    "dependencies": {
+      "koffi": "^3.1.2"
+    },
+    "devDependencies": {
+      "@electron/rebuild": "^4.2.0",
+      "@types/electron-devtools-installer": "^2.2.2",
+      "@types/fs-extra": "~11",
+      "@types/graceful-fs": "^4.1.5",
+      "@types/lodash.debounce": "^4.0.7",
+      "@types/lodash.throttle": "^4.1.7",
+      "@types/node": "^24.13.3",
+      "@types/semver": "^7.3.13",
+      "@types/tar-stream": "^3.1.3",
+      "@types/yazl": "^2.4.2",
+      "@vue/runtime-dom": "latest",
+      "@xmcl/client": "workspace:*",
+      "@xmcl/core": "workspace:*",
+      "@xmcl/file-transfer": "workspace:*",
+      "@xmcl/installer": "workspace:*",
+      "@xmcl/multiplayer-core": "workspace:*",
+      "@xmcl/nat-api": "workspace:*",
+      "@xmcl/oxlint-config": "workspace:*",
+      "@xmcl/resource": "workspace:*",
+      "@xmcl/runtime": "workspace:*",
+      "@xmcl/runtime-api": "workspace:*",
+      "@xmcl/stun-client": "^1.0.0",
+      "@xmcl/utils": "workspace:*",
+      "@xmcl/windows-utils": "^0.0.15",
+      "@xmcl/wrtc-multiplayer": "workspace:*",
+      "app-builder-lib": "26.15.0",
+      "builtin-modules": "^3.3.0",
+      "chalk": "^4.1.2",
+      "create-desktop-shortcuts": "^1.10.1",
+      "cross-env": "^5.2.1",
+      "dotenv": "16.0.1",
+      "electron": "43.5.0",
+      "electron-builder": "26.15.0",
+      "electron-devtools-installer": "^4.0.0",
+      "electron-updater": "^6.8.9",
+      "esbuild": "^0.28.1",
+      "esbuild-plugin-yaml": "^0.0.1",
+      "fast-xml-parser": "^5.7.3",
+      "file-type": "^21.3.1",
+      "filenamify": "^5.1.1",
+      "fs-extra": "^10.1.0",
+      "graceful-fs": "^4.2.10",
+      "lodash.debounce": "^4.0.8",
+      "node-abi": "3.60.0",
+      "node-datachannel": "0.32.3",
+      "node-disk-info": "^1.3.0",
+      "original-fs": "^1.2.0",
+      "oxfmt": "^0.48.0",
+      "oxlint": "^1.63.0",
+      "semver": "^7.5.4",
+      "source-map-support": "^0.5.21",
+      "tar-stream": "^3.1.7",
+      "tslib": "^2.5.0",
+      "tsx": "^4.21.0",
+      "typescript": "^5.9.3",
+      "undici": "^7.28.0"
+    }
+  },
+  {
+    "path": "xmcl-keystone-ui/package.json",
+    "name": "@xmcl/keystone-ui",
+    "version": "1.0.0",
+    "scripts": {
+      "build": "vite build --emptyOutDir && node ./scripts/verify-bundle.mjs",
+      "verify-bundle": "node ./scripts/verify-bundle.mjs",
+      "check": "vue-tsc --noEmit --project ./tsconfig.json",
+      "dev": "vite",
+      "lint": "oxlint -c ./node_modules/@xmcl/oxlint-config/oxlintrc.json .",
+      "lint:fix": "pnpm lint fix",
+      "i18n": "node ./scripts/i18n.mjs",
+      "lint:i18n": "node ./scripts/i18n.mjs lint",
+      "i18n:remove": "node ./scripts/i18n.mjs remove",
+      "i18n:rename": "node ./scripts/i18n.mjs rename",
+      "i18n:daemon": "node ./scripts/i18n.mjs daemon"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "@earendil-works/pi-agent-core": "0.81.1",
+      "@earendil-works/pi-ai": "0.81.1",
+      "@mdi/font": "^7.4.47",
+      "@vueuse/core": "^14.3.0",
+      "@xmcl/core": "workspace:*",
+      "@xmcl/curseforge": "workspace:*",
+      "@xmcl/game-data": "workspace:*",
+      "@xmcl/gamesetting": "workspace:*",
+      "@xmcl/installer": "workspace:*",
+      "@xmcl/instance": "workspace:*",
+      "@xmcl/mod-parser": "workspace:*",
+      "@xmcl/model": "workspace:*",
+      "@xmcl/modrinth": "workspace:*",
+      "@xmcl/resource": "workspace:*",
+      "@xmcl/resourcepack": "workspace:*",
+      "@xmcl/runtime-api": "workspace:*",
+      "@xmcl/semver": "workspace:*",
+      "@xmcl/text-component": "workspace:*",
+      "@xmcl/user": "workspace:*",
+      "async-mutex": "^0.5.0",
+      "driver.js": "^1.3.1",
+      "fuzzy": "^0.1.3",
+      "grid-layout-plus": "^1.1.1",
+      "markdown-it": "^14.1.1",
+      "markdown-it-link-attributes": "^4.0.1",
+      "semver": "^7.5.8",
+      "skinview3d": "^3.0.1",
+      "swrv": "^1.2.0",
+      "three": "0.156.1",
+      "undici-shim": "workspace:*",
+      "vanta": "^0.5.24",
+      "vue": "3.5.42",
+      "vue-i18n": "^11.4.0",
+      "vue-router": "^4.6.0",
+      "vuetify": "^4.0.6"
+    },
+    "devDependencies": {
+      "@intlify/message-compiler": "11.4.0",
+      "@intlify/unplugin-vue-i18n": "^11.0.0",
+      "@tanstack/vue-virtual": "^3.10.8",
+      "@types/js-yaml": "^4.0.9",
+      "@types/markdown-it": "^12.2.3",
+      "@types/node": "^24.13.3",
+      "@types/semver": "^7.5.8",
+      "@types/three": "^0.150.1",
+      "@vitejs/plugin-vue": "^6.0.6",
+      "@vue/compiler-dom": "3.5.33",
+      "@vue/compiler-sfc": "3.5.33",
+      "@xmcl/oxlint-config": "workspace:*",
+      "chalk": "^4.1.2",
+      "cross-env": "^5.2.1",
+      "js-yaml": "^4.1.0",
+      "lightningcss": "^1.32.0",
+      "oxlint": "^1.63.0",
+      "sass": "^1.81.0",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3",
+      "unocss": "^66.6.8",
+      "unplugin-auto-import": "^21.0.0",
+      "vite": "^8.0.11",
+      "vite-plugin-vuetify": "^2.1.3",
+      "vue-tsc": "^3.0.0"
+    }
+  },
+  {
+    "path": "xmcl-runtime-api/package.json",
+    "name": "@xmcl/runtime-api",
+    "version": "0.49.0",
+    "scripts": {
+      "build": "pnpm run build:cjs && pnpm run build:esm && pnpm run build:type",
+      "build:cjs": "esbuild --bundle --platform=node --outfile=dist/index.js --target=es2020 --format=cjs --external:semver index.ts",
+      "build:esm": "esbuild --bundle --platform=node --outfile=dist/index.mjs --target=es2020 --format=esm --external:semver index.ts",
+      "build:type": "tsc --project ./tsconfig.json",
+      "check": "tsc --noEmit --project ./tsconfig.json",
+      "lint": "oxlint -c ./node_modules/@xmcl/oxlint-config/oxlintrc.json .",
+      "fmt": "oxfmt -c .oxfmtrc.json .",
+      "lint:fix": "pnpm lint fix"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "dependencies": {
+      "zod": "^4.1.13",
+      "@xmcl/client": "workspace:*",
+      "@xmcl/instance": "workspace:*",
+      "@xmcl/resource": "workspace:*",
+      "@xmcl/file-transfer": "workspace:*",
+      "@xmcl/core": "workspace:*",
+      "@xmcl/curseforge": "workspace:*",
+      "@xmcl/forge-site-parser": "workspace:*",
+      "@xmcl/game-data": "workspace:*",
+      "@xmcl/gamesetting": "workspace:*",
+      "@xmcl/installer": "workspace:*",
+      "@xmcl/mod-parser": "workspace:*",
+      "@xmcl/model": "workspace:*",
+      "@xmcl/modrinth": "workspace:*",
+      "@xmcl/nbt": "workspace:*",
+      "@xmcl/resourcepack": "workspace:*",
+      "@xmcl/system": "workspace:*",
+      "@xmcl/text-component": "workspace:*",
+      "@xmcl/unzip": "workspace:*",
+      "@xmcl/user": "workspace:*"
+    },
+    "devDependencies": {
+      "@types/node": "^24.13.3",
+      "@xmcl/oxlint-config": "workspace:*",
+      "oxfmt": "^0.48.0",
+      "oxlint": "^1.63.0",
+      "esbuild": "^0.25.12",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3"
+    }
+  },
+  {
+    "path": "xmcl-runtime/package.json",
+    "name": "@xmcl/runtime",
+    "version": "1.0.0",
+    "scripts": {
+      "check": "tsc --project tsconfig.json --noEmit",
+      "fmt": "oxfmt -c .oxfmtrc.json .",
+      "lint": "oxlint -c ./node_modules/@xmcl/oxlint-config/oxlintrc.json .",
+      "lint:fix": "pnpm lint fix"
+    },
+    "engines": {
+      "node": ">=22.16.0"
+    },
+    "dependencies": {
+      "@aws-crypto/crc32": "^5.2.0",
+      "@azure/logger": "^1.4.0",
+      "@azure/monitor-opentelemetry-exporter": "1.0.0-beta.44",
+      "@azure/msal-common": "^16.11.1",
+      "@azure/msal-node": "^5.4.0",
+      "@azure/msal-node-extensions": "5.3.2",
+      "@earendil-works/pi-ai": "0.81.1",
+      "@opentelemetry/api": "^1.9.1",
+      "@opentelemetry/api-logs": "^0.220.0",
+      "@opentelemetry/resources": "2.9.0",
+      "@opentelemetry/sdk-logs": "0.220.0",
+      "@opentelemetry/sdk-trace-base": "2.9.0",
+      "@opentelemetry/sdk-trace-node": "2.9.0",
+      "@xmcl/client": "workspace:*",
+      "@xmcl/core": "workspace:*",
+      "@xmcl/curseforge": "workspace:*",
+      "@xmcl/discord-rpc": "workspace:*",
+      "@xmcl/file-transfer": "workspace:*",
+      "@xmcl/forge-site-parser": "workspace:*",
+      "@xmcl/game-data": "workspace:*",
+      "@xmcl/gamesetting": "workspace:*",
+      "@xmcl/installer": "workspace:*",
+      "@xmcl/instance": "workspace:*",
+      "@xmcl/mod-parser": "workspace:*",
+      "@xmcl/model": "workspace:*",
+      "@xmcl/modrinth": "workspace:*",
+      "@xmcl/multiplayer-core": "workspace:*",
+      "@xmcl/nat-api": "workspace:*",
+      "@xmcl/nbt": "workspace:*",
+      "@xmcl/resource": "workspace:*",
+      "@xmcl/resourcepack": "workspace:*",
+      "@xmcl/runtime-api": "workspace:*",
+      "@xmcl/schematic": "workspace:*",
+      "@xmcl/sqlite": "workspace:*",
+      "@xmcl/system": "workspace:*",
+      "@xmcl/text-component": "workspace:*",
+      "@xmcl/unzip": "workspace:*",
+      "@xmcl/user": "workspace:*",
+      "@xmcl/utils": "workspace:*",
+      "@xmcl/worker": "workspace:*",
+      "@xmcl/yauzl": "workspace:*",
+      "async-mutex": "^0.5.0",
+      "atomically": "^2.0.3",
+      "chokidar": "^4.0.3",
+      "create-desktop-shortcuts": "^1.10.1",
+      "fast-xml-parser": "^5.7.3",
+      "file-type": "^21.3.1",
+      "filenamify": "^5.1.1",
+      "fs-extra": "^10.1.0",
+      "graceful-fs": "^4.2.10",
+      "http-cache-semantics": "^4.1.0",
+      "iconv-lite": "^0.6.3",
+      "js-yaml": "^4.2.0",
+      "jschardet": "3.1.2",
+      "kysely": "^0.28.14",
+      "lodash.debounce": "^4.0.8",
+      "lodash.throttle": "^4.1.1",
+      "murmurhash": "^2.0.1",
+      "node-disk-info": "^1.3.0",
+      "png2icons": "^2.0.1",
+      "ssh2": "^1.16.0",
+      "tar-stream": "^3.1.7",
+      "undici": "^7.24.0",
+      "xxhash-wasm": "^1.0.2",
+      "yazl": "^2.5.1",
+      "zod": "^4.1.13"
+    },
+    "devDependencies": {
+      "@types/eventsource": "^1.1.10",
+      "@types/fs-extra": "~11",
+      "@types/graceful-fs": "^4.1.5",
+      "@types/http-cache-semantics": "^4.0.1",
+      "@types/js-yaml": "^4.0.9",
+      "@types/lodash.debounce": "^4.0.7",
+      "@types/lodash.throttle": "^4.1.7",
+      "@types/lzma-native": "^4.0.1",
+      "@types/node": "^24.13.3",
+      "@types/ssh2": "^1.15.5",
+      "@types/tar-stream": "^3.1.3",
+      "@types/ws": "^8.5.3",
+      "@types/yazl": "^2.4.2",
+      "@xmcl/oxlint-config": "workspace:*",
+      "cross-env": "^5.2.1",
+      "oxfmt": "^0.48.0",
+      "oxlint": "^1.63.0",
+      "source-map-support": "^0.5.21",
+      "tslib": "^2.5.0",
+      "typescript": "^5.9.3"
+    }
+  }
+]

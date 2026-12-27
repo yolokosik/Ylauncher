@@ -1,0 +1,98 @@
+packages:
+  - 'packages/**'
+  - 'xmcl-electron-app'
+  - 'xmcl-runtime-api'
+  - 'xmcl-runtime'
+  - 'xmcl-keystone-ui'
+  - 'xmcl-client-vue'
+  # NOTE: 'e2e' is intentionally NOT in this list. It's an opt-in sub-project
+  # so the default `pnpm install` doesn't pull Playwright (~14 MB) for the
+  # 95% of contributors who never run end-to-end tests. Install it on demand
+  # with `pnpm --prefix=e2e install`. See e2e/README.md.
+  - '.github/actions/*'
+allowBuilds:
+  # Squirrel.Windows is not a YLauncher target; do not run its optional installer script.
+  electron-winstaller: false
+  '@azure/msal-node-extensions': true
+  '@azure/msal-node-runtime': true
+  '@google/genai': true
+  '@parcel/watcher': true
+  cpu-features: true
+  electron: true
+  esbuild: true
+  keytar: true
+  koffi: true
+  node-datachannel: true
+  protobufjs: true
+  ssh2: true
+  vue-demi: true
+
+overrides:
+  # Targeted advisory fixes; runtime/toolchain majors otherwise preserved.
+  tinypool: '^2.1.2'
+  vitest: '4.1.11'
+  '@vitest/coverage-v8': '4.1.11'
+  builder-util-runtime: '^9.7.0'
+  'nanoid@>=3 <4': '^3.3.18'
+  'fflate@<0.7': '^0.6.11'
+  'immutable@>=5': '^5.1.8'
+  source-map-js: '^1.2.2'
+  # Keep all Vue runtime/compiler packages on the same patch level.
+  vue: '3.5.42'
+  '@vue/compiler-core': '3.5.42'
+  '@vue/compiler-dom': '3.5.42'
+  '@vue/compiler-sfc': '3.5.42'
+  '@vue/compiler-ssr': '3.5.42'
+  '@vue/reactivity': '3.5.42'
+  '@vue/runtime-core': '3.5.42'
+  '@vue/runtime-dom': '3.5.42'
+  '@vue/server-renderer': '3.5.42'
+  '@vue/shared': '3.5.42'
+  postcss: '^8.5.23'
+  rolldown: '^1.3.4'
+  ip: '^2.0.1'
+  form-data: '^4.0.4'
+  # Preserve the callback API required by legacy ASAR/crawlfs.
+  'glob@<8': '^7.2.3'
+  'glob@>=8': '^10.5.0'
+  semver: '^7.5.4'
+  rollup: '^4.59.0'
+  lodash: '^4.18.1'
+  tar-fs: '^2.1.3'
+  '@xmldom/xmldom': '^0.8.15'
+  minimatch: '>=3.1.3 <4.0.0 || >=5.1.7 <6.0.0 || >=9.0.6 <10.0.0 || >=10.2.1'
+  tar: '^7.5.21'
+  braces: '^3.0.3'
+  cross-spawn: '>=6.0.6 <7.0.0 || >=7.0.5'
+  undici: '^7.29.1'
+  tmp: '^0.2.7'
+  electron-updater: '^6.8.9'
+  picomatch: '>=2.3.2 <3.0.0 || >=3.0.2 <4.0.0 || >=4.0.4'
+  defu: '^6.1.5'
+  jws: '>=3.2.3 <4.0.0 || >=4.0.1'
+  ejs: '^3.1.10'
+  '@nevware21/ts-utils': '^0.14.0'
+  'brace-expansion@<2': '^1.1.21'
+  'brace-expansion@>=2 <3': '^2.1.7'
+  'brace-expansion@>=5': '^5.0.12'
+  micromatch: '^4.0.8'
+  uuid: '^14.0.1'
+  'ajv@<7': '^6.14.0'
+  'ajv@>=8': '^8.18.0'
+  js-yaml: '^4.3.2'
+  markdown-it: '^14.3.1'
+  '@opentelemetry/core': '^2.8.0'
+  smol-toml: '^1.7.1'
+  esbuild: '^0.28.1'
+  '@tootallnate/once': '>=2.0.1 <3.0.0 || >=3.0.1'
+
+# `cls-hooked` does `require('stack-chain')` but does not declare it in its
+# package.json — upstream relies on `async-hook-jl` hoisting it. pnpm's
+# isolated layout doesn't hoist transitive deps, so esbuild bundling
+# `applicationinsights → cls-hooked` fails with "Could not resolve
+# 'stack-chain'". Declare the missing dep here so it sits next to
+# cls-hooked in node_modules.
+packageExtensions:
+  cls-hooked:
+    dependencies:
+      stack-chain: '^1.3.7'

@@ -1,0 +1,4 @@
+{
+  "scope": "git diff --no-index --check for changed existing files except the secret-bearing original; no original private-key material copied",
+  "findings": []
+}

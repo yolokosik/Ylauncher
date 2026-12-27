@@ -1,0 +1,441 @@
+/* Winter cabin photograph by Kate Shashina, Unsplash License.
+   https://unsplash.com/photos/Dmczd2VgaHk */
+.ylauncher-new-year .ylauncher-next {
+  --yl-canvas: #f6f5ee;
+  --yl-sidebar: #fbfaf4;
+  --yl-surface: #fffefa;
+  --yl-surface-hover: #e8eee5;
+  --yl-border: #cfd9cb;
+  --yl-text: #193830;
+  --yl-muted: #52685e;
+  --yl-accent: #246247;
+  --yl-accent-soft: #deebde;
+  --yl-gold: #876023;
+  --yl-gold-soft: #f3e3c2;
+  background:
+    radial-gradient(1100px 560px at 96% -8%, color-mix(in srgb, #e6b96a 24%, transparent), transparent 62%),
+    radial-gradient(900px 560px at -8% 106%, color-mix(in srgb, #2f7a5c 14%, transparent), transparent 60%),
+    var(--yl-canvas) !important;
+}
+
+.ylauncher-new-year .ylauncher-next.dark {
+  --yl-canvas: #0c1b1a;
+  --yl-sidebar: #102420;
+  --yl-surface: #182e2a;
+  --yl-surface-hover: #223e36;
+  --yl-border: #344b41;
+  --yl-text: #f7f5e9;
+  --yl-muted: #b0c3b7;
+  --yl-accent: #a8dbc1;
+  --yl-accent-soft: #244438;
+  --yl-gold: #ecc88b;
+  --yl-gold-soft: #3a3222;
+  background:
+    radial-gradient(1100px 560px at 96% -8%, color-mix(in srgb, #e6b96a 14%, transparent), transparent 62%),
+    radial-gradient(900px 560px at -8% 106%, color-mix(in srgb, #2f7a5c 22%, transparent), transparent 60%),
+    var(--yl-canvas) !important;
+}
+
+/* Let the winter canvas and the global snowfall show through the shell. */
+.ylauncher-new-year .ylauncher-next .app-layout,
+.ylauncher-new-year .ylauncher-next .app-layout > main {
+  background: transparent;
+}
+
+.ylauncher-new-year .yl-sidebar {
+  border-right-color: color-mix(in srgb, var(--yl-gold) 28%, var(--yl-border));
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--yl-gold) 9%, var(--yl-sidebar)) 0%, var(--yl-sidebar) 34%, color-mix(in srgb, var(--yl-accent) 7%, var(--yl-sidebar)) 100%);
+}
+
+.ylauncher-new-year .ylauncher-next:not(.dark),
+.ylauncher-new-year .ylauncher-next:not(.dark) .v-theme--light,
+.ylauncher-new-year .v-overlay.v-theme--light {
+  --v-theme-primary: 36, 98, 71;
+  --v-theme-on-primary: 255, 255, 255;
+}
+
+.ylauncher-new-year .ylauncher-next.dark,
+.ylauncher-new-year .ylauncher-next.dark .v-theme--dark,
+.ylauncher-new-year .v-overlay.v-theme--dark {
+  --v-theme-primary: 168, 219, 193;
+  --v-theme-on-primary: 16, 42, 32;
+}
+
+.ylauncher-new-year .yl-brand-mark {
+  color: #fff7dd;
+  background: linear-gradient(150deg, #4f836b, #174d3c 64%);
+  box-shadow: inset 0 0 0 1px #e0c49280, 0 8px 18px -10px #0b2b21;
+}
+
+/* Hand-drawn Santa hat on the brand mark (inline SVG, no external asset). */
+.ylauncher-new-year .yl-brand-mark::after {
+  content: '';
+  position: absolute;
+  top: -15px;
+  right: -10px;
+  width: 28px;
+  height: 25px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2028'%3E%3Cpath%20d='M4.5%2019.5C6%2012%2011.5%206%2018.5%204.8%2022%204.2%2025%205.6%2026.6%208.8%2024%208.4%2021%209.6%2018%2012.6%2014.5%2016%2010.5%2018.4%204.5%2019.5Z'%20fill='%23cf4a41'/%3E%3Ccircle%20cx='26.8'%20cy='9.2'%20r='3.1'%20fill='%23f8f3e7'/%3E%3Crect%20x='3'%20y='17.6'%20width='18.5'%20height='5.6'%20rx='2.8'%20fill='%23f8f3e7'/%3E%3Cpath%20d='M6%2019.6c4.2-.3%208-1.6%2011.2-3.6'%20fill='none'%20stroke='%23e9dcc4'%20stroke-width='1'%20stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  transform: rotate(6deg);
+  filter: drop-shadow(0 1px 1px rgba(6, 24, 20, .45));
+  pointer-events: none;
+}
+
+.ylauncher-new-year .yl-overview .yl-page-heading .yl-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--yl-gold);
+}
+
+.ylauncher-new-year .yl-overview .yl-page-heading h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(27px, 3.1vw, 40px);
+  font-weight: 500;
+  letter-spacing: -.035em;
+}
+
+.ylauncher-new-year .yl-hero {
+  background: #0b2527;
+  border-color: color-mix(in srgb, var(--yl-gold) 48%, var(--yl-border));
+  box-shadow: inset 0 1px 0 #fff3, 0 26px 50px -34px #061a18;
+}
+
+.ylauncher-new-year .yl-hero::before {
+  background-image: linear-gradient(90deg, #092222 4%, #092223ed 25%, #09222370 54%, transparent 77%), url('./new-year-cabin.webp');
+  background-size: cover, 84% auto;
+  background-repeat: no-repeat;
+  background-position: center, right 50%;
+}
+
+/* Warm window glow and a few twinkling stars over the winter photo. */
+.ylauncher-new-year .yl-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(180px 140px at 79% 66%, rgba(255, 196, 110, .34), transparent 72%),
+    radial-gradient(1.6px 1.6px at 14% 24%, #fff, transparent),
+    radial-gradient(1.4px 1.4px at 27% 38%, #ffe8bd, transparent),
+    radial-gradient(1.8px 1.8px at 38% 18%, #fff, transparent),
+    radial-gradient(1.4px 1.4px at 47% 32%, #e9f6ff, transparent),
+    radial-gradient(1.6px 1.6px at 58% 14%, #fff, transparent);
+  animation: yl-twinkle 4.5s ease-in-out infinite alternate;
+}
+
+@keyframes yl-twinkle {
+  from { opacity: .55; }
+  to { opacity: .95; }
+}
+
+/* Festive pill with the countdown to the New Year. */
+.yl-hero-chip {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding: 5px 11px;
+  border: 1px solid #e8c98b59;
+  border-radius: 999px;
+  background: #0b2423bd;
+  color: #ffe3ad;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: .01em;
+  backdrop-filter: blur(4px);
+  box-shadow: inset 0 1px 0 #ffffff22;
+}
+
+/* Hanging fairy lights along the top edge of the hero. */
+.yl-garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  height: 34px;
+  padding: 0 20px;
+  pointer-events: none;
+}
+
+.yl-garland::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 12px;
+  right: 12px;
+  height: 13px;
+  border-bottom: 1.5px solid color-mix(in srgb, #e6c48a 60%, transparent);
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+.yl-garland > span {
+  --yl-bulb-color: #ffd98a;
+  position: relative;
+  width: 7px;
+  height: 9px;
+  margin-top: 10px;
+  border-radius: 50% 50% 46% 46%;
+  background: radial-gradient(circle at 35% 28%, #fff8e6 0 16%, var(--yl-bulb-color) 58%);
+  box-shadow:
+    0 0 6px 1px color-mix(in srgb, var(--yl-bulb-color) 72%, transparent),
+    0 0 15px 3px color-mix(in srgb, var(--yl-bulb-color) 34%, transparent);
+  animation: yl-bulb-twinkle 2.8s ease-in-out infinite alternate;
+  animation-delay: calc(var(--yl-bulb) * -0.37s);
+}
+
+.yl-garland > span::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 2px;
+  width: 3px;
+  height: 4px;
+  border-radius: 1px;
+  background: #c9a35e;
+}
+
+.yl-garland > span:nth-child(4n + 1) { --yl-bulb-color: #ffd98a; }
+.yl-garland > span:nth-child(4n + 2) { --yl-bulb-color: #ff7a6b; }
+.yl-garland > span:nth-child(4n + 3) { --yl-bulb-color: #fff3d1; }
+.yl-garland > span:nth-child(4n + 4) { --yl-bulb-color: #8fe0b0; }
+.yl-garland > span:nth-child(odd) { margin-top: 14px; }
+.yl-garland > span:nth-child(3n) { margin-top: 8px; }
+
+@keyframes yl-bulb-twinkle {
+  from { opacity: .62; transform: scale(.94); }
+  to { opacity: 1; transform: scale(1.06); }
+}
+
+.ylauncher-new-year .yl-hero-label { color: #ffe4b1; }
+.ylauncher-new-year .yl-hero-label > span {
+  background: #f6c976;
+  box-shadow: 0 0 8px #eeb863a6;
+}
+.ylauncher-new-year .yl-hero-footer {
+  background: #112d29f5;
+  border-color: #d8bb783f;
+}
+.ylauncher-new-year .yl-hero-footer-info { color: #e6c891; }
+.ylauncher-new-year .yl-hero-footer-info small { color: #c9d8cb; }
+.ylauncher-new-year .yl-nav-item.is-active > .v-icon { color: var(--yl-gold); }
+.ylauncher-new-year .yl-quick-icon-blue { background: #cda35d20; color: var(--yl-gold); }
+.ylauncher-new-year :is(a, button):focus-visible { outline-color: var(--yl-accent); }
+
+.yl-new-year-swatch {
+  display: block;
+  width: 56px;
+  height: 40px;
+  border-radius: 6px;
+  background: #12332e url('./new-year-cabin.webp') 78% 50% / cover;
+}
+
+/* Harmonize primary launch CTA with the evergreen & gold New Year palette */
+.ylauncher-new-year .ylauncher-next .yl-main-launch {
+  --v-theme-primary: 236, 200, 139;
+  --v-theme-on-primary: 15, 38, 31;
+  color: #0f261f;
+}
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch,
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch.bg-blue {
+  background-color: #ecc88b !important;
+  color: #0f261f !important;
+}
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch:hover {
+  background-color: #f4d69f !important;
+}
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-play-inset,
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-menu-inset {
+  color: #0f261f !important;
+}
+
+/* Lightweight CSS-only snowfall inside the home hero banner */
+.yl-snow-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.ylauncher-new-year .yl-hero-content,
+.ylauncher-new-year .yl-hero-footer {
+  z-index: 2;
+}
+
+.yl-snow-plane {
+  position: absolute;
+  inset: -160px 0 0 0;
+  background-repeat: repeat;
+  will-change: transform;
+}
+
+.yl-snow-plane--far {
+  opacity: 0.42;
+  background-size: 240px 240px;
+  background-image:
+    radial-gradient(1.5px 1.5px at 24px 36px, #fff, transparent),
+    radial-gradient(2px 2px at 96px 112px, #f7f4e8, transparent),
+    radial-gradient(1.5px 1.5px at 172px 58px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 210px 184px, #e6f2ec, transparent),
+    radial-gradient(2px 2px at 54px 196px, #fff, transparent);
+  animation: yl-snow-drift-far 18s linear infinite;
+}
+
+.yl-snow-plane--near {
+  opacity: 0.65;
+  background-size: 320px 320px;
+  background-image:
+    radial-gradient(2.5px 2.5px at 42px 84px, #fff, transparent),
+    radial-gradient(2px 2px at 148px 28px, #fffaf0, transparent),
+    radial-gradient(3px 3px at 256px 142px, #fff, transparent),
+    radial-gradient(2px 2px at 112px 248px, #eef8f4, transparent),
+    radial-gradient(2.5px 2.5px at 286px 274px, #fff, transparent);
+  animation: yl-snow-drift-near 12s linear infinite;
+}
+
+@keyframes yl-snow-drift-far {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(24px, 240px, 0); }
+}
+
+@keyframes yl-snow-drift-near {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-28px, 320px, 0); }
+}
+
+/* ---- Festive shell polish: navigation, cards, buttons ---- */
+.ylauncher-new-year .yl-nav-item.is-active {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--yl-gold) 28%, var(--yl-accent-soft)), var(--yl-accent-soft) 78%);
+  border-color: color-mix(in srgb, var(--yl-gold) 46%, transparent);
+  box-shadow: inset 3px 0 0 var(--yl-gold);
+}
+
+.ylauncher-new-year .yl-instance-card,
+.ylauncher-new-year .yl-quick-card {
+  background: linear-gradient(180deg, color-mix(in srgb, #fff 12%, var(--yl-surface)), var(--yl-surface));
+  box-shadow: inset 0 1px 0 #ffffff33, 0 10px 24px -20px #0b2a22;
+  transition: border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.ylauncher-new-year .yl-instance-card:hover,
+.ylauncher-new-year .yl-quick-card:hover {
+  border-color: color-mix(in srgb, var(--yl-gold) 62%, var(--yl-border));
+  box-shadow: inset 0 1px 0 #ffffff44, 0 14px 28px -20px color-mix(in srgb, var(--yl-gold) 72%, transparent);
+  transform: translateY(-1px);
+}
+
+.ylauncher-new-year .yl-instance-card.is-selected {
+  border-color: color-mix(in srgb, var(--yl-gold) 68%, var(--yl-accent));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--yl-gold) 32%, transparent), 0 14px 28px -22px color-mix(in srgb, var(--yl-gold) 80%, transparent);
+}
+
+.ylauncher-new-year .yl-quick-icon {
+  background: color-mix(in srgb, var(--yl-gold) 18%, transparent);
+  color: var(--yl-gold);
+}
+
+.ylauncher-new-year .yl-quick-icon-purple {
+  background: color-mix(in srgb, #c9504a 18%, transparent);
+  color: #b8483f;
+}
+
+.ylauncher-new-year .yl-quick-icon-blue {
+  background: color-mix(in srgb, var(--yl-gold) 20%, transparent);
+  color: var(--yl-gold);
+}
+
+.ylauncher-new-year .ylauncher-next .yl-create-instance {
+  border-color: color-mix(in srgb, var(--yl-gold) 45%, var(--yl-border));
+}
+
+.ylauncher-new-year .yl-create-instance:hover {
+  background: color-mix(in srgb, var(--yl-gold) 12%, var(--yl-accent-soft));
+  border-color: var(--yl-gold);
+  color: var(--yl-text);
+}
+
+/* Frosted winter canvas for secondary surfaces */
+.ylauncher-new-year .yl-search,
+.ylauncher-new-year .yl-sort-group {
+  background: color-mix(in srgb, var(--yl-surface) 88%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.ylauncher-new-year .yl-section-heading a:hover {
+  text-decoration: underline;
+}
+
+/* Gold sheen on the main launch CTA */
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch,
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch.bg-blue {
+  background-image: linear-gradient(135deg, #f6dfb0 0%, #e9c17c 52%, #d9aa5f 100%) !important;
+  box-shadow: inset 0 1px 0 #fff8, 0 10px 24px -14px #e2b96e99;
+}
+
+.ylauncher-new-year .ylauncher-next .yl-main-launch .btn-launch:hover {
+  background-image: linear-gradient(135deg, #fbe9c4 0%, #f0cd8c 52%, #e2b56b 100%) !important;
+}
+
+/* ---- Global snowfall behind the app content ---- */
+.yl-global-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.yl-global-snow .yl-snow-plane {
+  inset: -360px 0 0 0;
+}
+
+.yl-global-snow .yl-snow-plane--far { opacity: .34; }
+.yl-global-snow .yl-snow-plane--near { opacity: .5; }
+
+/* ---- Mod catalog: calmer rows and festive selection ---- */
+.ylauncher-new-year .market-base .market-virtual-list .v-list-item {
+  border-radius: 9px;
+  transition: background-color .16s ease, box-shadow .16s ease;
+}
+
+.ylauncher-new-year .market-base .market-virtual-list .v-list-item:hover {
+  background-color: color-mix(in srgb, var(--yl-gold) 9%, transparent);
+}
+
+.ylauncher-new-year .market-base .market-virtual-list .v-list-item.v-list-item--active {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--yl-gold) 24%, var(--yl-accent-soft)), color-mix(in srgb, var(--yl-accent-soft) 72%, transparent)) !important;
+  box-shadow: inset 3px 0 0 var(--yl-gold);
+}
+
+.ylauncher-new-year .market-base .market-virtual-list .v-list-item.v-list-item--active > .v-list-item__overlay {
+  opacity: 0;
+}
+
+.ylauncher-new-year .market-base .market-list-header__count-main {
+  color: var(--yl-text);
+  font-weight: 600;
+}
+
+.ylauncher-new-year .market-base .market-list-header__count-total {
+  color: var(--yl-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yl-snow-layer,
+  .yl-global-snow {
+    display: none;
+  }
+  .yl-garland > span,
+  .ylauncher-new-year .yl-hero::after {
+    animation: none;
+  }
+}

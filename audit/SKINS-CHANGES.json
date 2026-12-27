@@ -1,0 +1,74 @@
+[
+  {
+    "file": "AUDIT-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "CHANGELOG.md",
+    "change": "modified"
+  },
+  {
+    "file": "README.md",
+    "change": "modified"
+  },
+  {
+    "file": "SKINS-RU.md",
+    "change": "added"
+  },
+  {
+    "file": "audit/CHANGES-RU.md",
+    "change": "modified"
+  },
+  {
+    "file": "audit/CHANGES.json",
+    "change": "modified"
+  },
+  {
+    "file": "audit/SKINS-CHANGES.json",
+    "change": "added"
+  },
+  {
+    "file": "audit/SKINS-validation.json",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime-api/src/util/launch.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime-api/src/util/launch.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/launch/LaunchService.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/user/offlineTexture.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/user/offlineTexture.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/user/pluginOfflineUser.test.ts",
+    "change": "added"
+  },
+  {
+    "file": "xmcl-runtime/user/pluginOfflineUser.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/pluginYggdrasilHandler.test.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/pluginYggdrasilHandler.ts",
+    "change": "modified"
+  },
+  {
+    "file": "xmcl-runtime/yggdrasilServer/skinDelivery.test.ts",
+    "change": "added"
+  }
+]
