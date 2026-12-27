@@ -64,7 +64,7 @@ $excludeDirNames = @(
   '.workbuddy-ai'
 )
 $excludePaths = @(
-  (Join-Path $root 'xmcl-electron-app\build'),
+  (Join-Path $root 'xmcl-electron-app\build\output'),
   (Join-Path $root 'xmcl-electron-app\meta.json'),
   (Join-Path $root 'e2e\artifacts'),
   (Join-Path $root 'e2e\test-results'),
