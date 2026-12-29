@@ -132,7 +132,7 @@ jobs:
     - name: Synchronize formula repository
       working-directory: homebrew-xmcl
       run: git pull --ff-only origin master
-    - uses: actions/github-script@v8
+    - uses: actions/github-script@v9
       name: Update Brew Formula
       with: 
         result-encoding: string
@@ -203,7 +203,7 @@ jobs:
           repository: "voxelum/x-minecraft-launcher"
           tag: ${{ github.event.release.tag_name }}
           fileName: "version"
-      - uses: actions/github-script@v8
+      - uses: actions/github-script@v9
         name: Get Release Version
         id: version
         with: 
