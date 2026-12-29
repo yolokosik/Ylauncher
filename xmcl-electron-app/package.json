@@ -57,7 +57,7 @@
     "chalk": "^4.1.2",
     "create-desktop-shortcuts": "^1.10.1",
     "cross-env": "^5.2.1",
-    "dotenv": "16.0.1",
+    "dotenv": "16.6.1",
     "electron": "43.8.13",
     "electron-builder": "26.15.0",
     "electron-devtools-installer": "^4.0.0",
